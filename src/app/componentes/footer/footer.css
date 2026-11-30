@@ -1,0 +1,124 @@
+:host {
+  display: block;
+}
+
+.footer {
+  background: #241542;
+  color: #fff;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 48px 24px 28px;
+}
+
+/* ---------- Parte de cima (4 colunas) ---------- */
+.topo {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr 1.1fr 1fr;
+  gap: 32px;
+  padding-bottom: 36px;
+}
+
+/* ---------- Logo ---------- */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo-icone {
+  width: 26px;
+  height: 26px;
+  fill: #b9a3f0;
+  shape-rendering: crispEdges;
+}
+
+.logo-icone .centro {
+  fill: #ffffff;
+}
+
+.logo-texto {
+  font-family: 'Silkscreen', monospace;
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+.slogan {
+  margin: 20px 0 0;
+  font-size: 14px;
+  color: #cfc4e8;
+}
+
+/* ---------- Colunas de links ---------- */
+.coluna {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.coluna h4 {
+  margin: 0 0 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #b9a8e0;
+}
+
+.coluna a {
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.coluna a:hover {
+  color: #b9a3f0;
+}
+
+/* ---------- Faixa de baixo ---------- */
+.base {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 11px;
+  color: #cfc4e8;
+}
+
+.game-on {
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 1px;
+}
+
+/* ---------- Telas menores ---------- */
+@media (max-width: 800px) {
+  .topo {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .marca {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .topo {
+    grid-template-columns: 1fr;
+  }
+
+  .base {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

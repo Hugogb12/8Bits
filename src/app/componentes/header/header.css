@@ -1,0 +1,184 @@
+:host {
+  display: block;
+}
+
+.header {
+  background: #f6f3fb;
+  border-bottom: 2px solid #ddd3f3;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 88px;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+/* ---------- Logo ---------- */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #6a2fc4;
+}
+
+.logo-icone {
+  width: 32px;
+  height: 32px;
+  fill: #6a2fc4;
+  shape-rendering: crispEdges;
+}
+
+.logo-icone .centro {
+  fill: #4a1d96;
+}
+
+.logo-texto {
+  font-family: 'Silkscreen', monospace;
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+/* ---------- Navegação ---------- */
+.nav {
+  display: flex;
+  gap: 36px;
+}
+
+.nav a {
+  position: relative;
+  padding: 8px 0;
+  color: #1c1530;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.15s;
+}
+
+.nav a:hover,
+.nav a.ativo {
+  color: #6a2fc4;
+}
+
+/* sublinhado do link ativo */
+.nav a.ativo::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 3px;
+  border-radius: 2px;
+  background: #6a2fc4;
+}
+
+/* ---------- Busca ---------- */
+.busca {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  width: 284px;
+  height: 44px;
+  padding: 0 8px 0 16px;
+  background: #fff;
+  border: 1px solid #d4cbe6;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.busca:focus-within {
+  border-color: #6a2fc4;
+  box-shadow: 0 0 0 3px rgba(106, 47, 196, 0.15);
+}
+
+.busca input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 14px;
+  color: #1c1530;
+}
+
+.busca input::placeholder {
+  color: #6f6785;
+}
+
+.busca button {
+  display: flex;
+  padding: 6px;
+  border: 0;
+  background: none;
+  color: #1c1530;
+  cursor: pointer;
+}
+
+/* ---------- Ações (Entrar / Carrinho) ---------- */
+.acoes {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  height: 34px;
+  padding-left: 26px;
+  border-left: 1px solid #ddd3f3;
+}
+
+.acao {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1c1530;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.15s;
+}
+
+.acao:hover {
+  color: #6a2fc4;
+}
+
+/* ícones de linha */
+.icone {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- Telas menores ---------- */
+@media (max-width: 960px) {
+  .container {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    padding: 16px;
+  }
+
+  .nav {
+    gap: 20px;
+  }
+
+  .acoes {
+    margin-left: auto;
+    gap: 20px;
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .busca {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+  }
+}

@@ -1,36 +1,71 @@
-<section class="login-card" aria-labelledby="login-title">
-  <header class="login-header">
-    <h1 id="login-title">Cadastrar Usuário</h1>
-    <p>Crie uma Conta</p>
+<section class="cadastro-card" aria-labelledby="cadastro-title">
+  <header class="cadastro-header">
+    <h1 id="cadastro-title">Cadastro</h1>
+    <p>Crie sua conta para começar</p>
   </header>
 
-  <form class="login-form" action="/login" method="post">
+  <form class="cadastro-form" (ngSubmit)="cadastrar()">
     <div class="form-group">
-      <label for="email">Usuário</label>
-      <input id="usuario" name="usuario" type="text" placeholder="Nome de usuário"/>
+      <label for="nome">Nome completo</label>
+      <input
+      id="nome"
+      name="nome"
+      type="text"
+      placeholder="Seu nome"
+      [(ngModel)]="usuario.nome"
+      required />
     </div>
 
     <div class="form-group">
       <label for="email">E-mail</label>
-      <input id="email" name="email" type="email" placeholder="seu@email.com" autocomplete="email" required/>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        placeholder="voce@exemplo.com"
+        [(ngModel)]="usuario.email"
+        required
+      />
     </div>
 
     <div class="form-group">
       <label for="senha">Senha</label>
-      <input id="senha" name="senha" type="password" placeholder="Digite sua senha" autocomplete="current-password"
-        required />
+      <input
+        id="senha"
+        name="senha"
+        type="password"
+        placeholder="Mínimo de 6 caracteres"
+        [(ngModel)]="usuario.senha"
+        autocomplete="new-password"
+        required
+      />
     </div>
 
     <div class="form-group">
-      <label for="senha">Confirmar Senha</label>
-      <input id="conf-senha" name="conf-senha" type="password" placeholder="Confirme sua senha" autocomplete="current-password"
-        required />
+      <label for="confirmarSenha">Confirmar senha</label>
+      <input
+        id="confirmarSenha"
+        name="confirmarSenha"
+        type="password"
+        [(ngModel)]="confirmarSenha"
+        autocomplete="new-password"
+        required
+      />
     </div>
 
-    <button type="submit" class="btn-submit">Cadastrar</button>
+    <label class="checkbox-label">
+      <input type="checkbox" name="termos" [(ngModel)]="aceitouTermos" required />
+      Li e aceito os termos de uso
+    </label>
+
+    @if (mensagemErro) {
+      <p style="color: #dc2626; font-size: 0.9rem; margin: 8px 0;">{{ mensagemErro }}</p>
+    }
+
+    <button type="submit" class="btn-submit">Criar conta</button>
   </form>
 
-  <footer class="login-footer">
+  <footer class="cadastro-footer">
     <p>Já possui uma conta? <a routerLink="/usuario/login">Faça Login</a></p>
   </footer>
 </section>

@@ -1,0 +1,47 @@
+<footer class="footer">
+  <div class="container">
+    <div class="topo">
+      <!-- Marca -->
+      <div class="marca">
+        <a routerLink="/" class="logo" aria-label="8bits - página inicial">
+          <svg class="logo-icone" viewBox="0 0 30 30" aria-hidden="true">
+            <rect x="10" y="0" width="10" height="10" />
+            <rect x="0" y="10" width="10" height="10" />
+            <rect x="10" y="10" width="10" height="10" class="centro" />
+            <rect x="20" y="10" width="10" height="10" />
+            <rect x="10" y="20" width="10" height="10" />
+          </svg>
+          <span class="logo-texto">8bits</span>
+        </a>
+        <p class="slogan">Sua loja gamer e tech.</p>
+      </div>
+
+      <!-- Navegação -->
+      <nav class="coluna" aria-label="Navegação">
+        <h4>Navegação</h4>
+        <a routerLink="/">Início</a>
+        <a routerLink="/produtos">Produtos</a>
+        <a routerLink="/promocoes">Promoções</a>
+      </nav>
+
+      <!-- Conta -->
+      <nav class="coluna" aria-label="Sua conta">
+        <h4>Sua conta</h4>
+        <a routerLink="/login">Entrar</a>
+        <a routerLink="/cadastro">Criar conta</a>
+        <a routerLink="/carrinho">Carrinho</a>
+      </nav>
+
+      <!-- Contato -->
+      <div class="coluna">
+        <h4>Contato</h4>
+        <a href="mailto:contato@8bits.com.br">contato&#64;8bits.com.br</a>
+      </div>
+    </div>
+
+    <div class="base">
+      <span>© {{ ano }} 8bits. Todos os direitos reservados.</span>
+      <span class="game-on">GAME ON.</span>
+    </div>
+  </div>
+</footer>

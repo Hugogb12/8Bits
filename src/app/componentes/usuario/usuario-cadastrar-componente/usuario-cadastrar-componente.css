@@ -1,0 +1,176 @@
+/* ===== Página (centraliza o card) ===== */
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 64px 16px 88px;
+  background: #f6f3fb;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #1c1530;
+}
+
+/* ===== Card ===== */
+.cadastro-card {
+  width: 100%;
+  max-width: 470px;
+  padding: 32px 32px 36px;
+  background: #fff;
+  border: 1px solid #cbbfe8;
+  box-shadow: 6px 6px 0 #241542;
+  box-sizing: border-box;
+}
+
+/* ===== Cabeçalho ===== */
+.cadastro-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.cadastro-header h1 {
+  margin: 0;
+  font-family: 'Silkscreen', monospace;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #241542;
+}
+
+.cadastro-header p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: #6f6785;
+}
+
+/* ===== Formulário ===== */
+.cadastro-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-group input {
+  height: 42px;
+  padding: 0 14px;
+  border: 1px solid #cbbfe8;
+  border-radius: 0;
+  background: #fff;
+  font: inherit;
+  font-size: 14px;
+  color: #1c1530;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.form-group input::placeholder {
+  color: #8a829e;
+}
+
+.form-group input:focus {
+  border-color: #6a2fc4;
+  box-shadow: 0 0 0 3px rgba(106, 47, 196, 0.15);
+}
+
+/* ===== Termos ===== */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #4b4363;
+  cursor: pointer;
+}
+
+.checkbox-label input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #6a2fc4;
+  cursor: pointer;
+}
+
+/* ===== Erro ===== */
+.mensagem-erro {
+  margin: 0;
+  padding: 10px 12px;
+  background: #fdecef;
+  border-left: 3px solid #c0264a;
+  font-size: 13px;
+  color: #9b1c3a;
+}
+
+/* ===== Botão ===== */
+.btn-submit {
+  height: 44px;
+  margin-top: 4px;
+  border: 2px solid #241542;
+  border-radius: 0;
+  background: #6a2fc4;
+  box-shadow: 4px 4px 0 #241542;
+  color: #fff;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.08s, box-shadow 0.08s, background 0.15s;
+}
+
+.btn-submit:hover {
+  background: #5a24ad;
+}
+
+.btn-submit:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0 0 0 #241542;
+}
+
+.btn-submit:focus-visible {
+  outline: 3px solid rgba(106, 47, 196, 0.35);
+  outline-offset: 3px;
+}
+
+/* ===== Rodapé do card ===== */
+.cadastro-footer {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.cadastro-footer p {
+  margin: 0;
+  font-size: 13px;
+  color: #6f6785;
+}
+
+.cadastro-footer a {
+  margin-left: 4px;
+  color: #6a2fc4;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cadastro-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Celular ===== */
+@media (max-width: 480px) {
+  :host {
+    padding: 40px 16px;
+  }
+
+  .cadastro-card {
+    padding: 24px 20px 28px;
+  }
+}
