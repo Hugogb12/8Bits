@@ -1,6 +1,14 @@
-import { Service } from '@angular/core';
+import { inject, Service } from '@angular/core';
+import { Observable } from 'rxjs';
+import { Usuario } from '../Usuario';
+import { HttpClient } from '@angular/common/http';
 
 @Service()
 export class UsuarioService {
     urlAPI = "http://localhost:3000/usuarios";
+    private http = inject(HttpClient);
+
+    criarUsuario(usuario: Usuario): Observable<Usuario> {
+        return this.http.post<Usuario>(this.urlAPI, usuario)
+    }
 }
