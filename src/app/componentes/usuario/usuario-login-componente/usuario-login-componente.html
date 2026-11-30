@@ -4,15 +4,15 @@
     <p>Acesse sua conta para continuar</p>
   </header>
 
-  <form class="login-form" action="/login" method="post">
+  <form class="login-form" action="/login" method="post" (ngSubmit)="login()">
     <div class="form-group">
       <label for="email">E-mail</label>
-      <input id="email" name="email" type="email" placeholder="seu@email.com" autocomplete="email" required />
+      <input id="email" name="email" type="email" placeholder="seu@email.com" autocomplete="email" [(ngModel)]="email" required />
     </div>
 
     <div class="form-group">
       <label for="senha">Senha</label>
-      <input id="senha" name="senha" type="password" placeholder="Digite sua senha" autocomplete="current-password"
+      <input id="senha" name="senha" type="password" placeholder="Digite sua senha" autocomplete="current-password" [(ngModel)]="password"
         required />
     </div>
 
