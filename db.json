@@ -258,6 +258,5 @@
       "preco_pago": 67,
       "id": "NMJRJMeIvFY"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
