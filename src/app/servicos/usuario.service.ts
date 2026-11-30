@@ -9,6 +9,11 @@ export class UsuarioService {
     private http = inject(HttpClient);
 
     criarUsuario(usuario: Usuario): Observable<Usuario> {
-        return this.http.post<Usuario>(this.urlAPI, usuario)
+      return this.http.post<Usuario>(this.urlAPI, usuario)
+    }
+
+    login(email: string): Observable<Usuario[]> {
+      return this.http.get<Usuario[]>(`${this.urlAPI}?email=${email}`);
     }
 }
+
