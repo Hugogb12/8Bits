@@ -17,14 +17,20 @@
     </div>
 
     <div class="filtro">
-      <label for="preco">Faixa de preço</label>
-      <select id="preco" name="preco">
-        <option value="todos">Todos os preços</option>
-        <option value="ate-100">Até R$ 100</option>
-        <option value="100-200">R$ 100 a R$ 200</option>
-        <option value="acima-200">Acima de R$ 200</option>
-      </select>
-    </div>
+  <label for="preco">Faixa de preço</label>
+
+  <select
+    id="preco"
+    name="preco"
+    [(ngModel)]="faixaPreco"
+    (change)="filtrarPorPreco()"
+  >
+    <option value="todos">Todos os preços</option>
+    <option value="ate-100">Até R$ 100</option>
+    <option value="100-200">R$ 100 a R$ 200</option>
+    <option value="acima-200">Acima de R$ 200</option>
+  </select>
+</div>
 
     <div class="filtro filtro-ordenar">
       <label for="ordenar">Ordenar por</label>
@@ -39,14 +45,15 @@
 
   <!-- ===== Contador =====
          Depois: trocar o "6" pela quantidade vinda do .ts -->
-  <p class="contador">6 produtos</p>
-
+<p class="contador">
+  {{ jogosFiltrados.length }} produtos
+</p>
   <!-- ===== Grade de produtos =====
          Os 6 cards abaixo são fixos só para montar o visual.
          Quando tiverem a lista no .ts, apaguem todos e deixem
          só UM card dentro de um @for (o modelo está no fim do arquivo). -->
   <div class="grade-produtos">
-    @for(jogo of jogos; track jogo.id) {
+    @for(jogo of jogosFiltrados; track jogo.id) {
     <article class="card-produto">
       <div class="card-imagem">
         <img [src]="jogo.img" alt="jogo.nome"/>
