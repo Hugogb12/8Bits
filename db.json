@@ -121,7 +121,7 @@
     },
     {
       "id": "Gh5IjKlMnOp",
-      "nome": "EA Sports FC 25",
+      "nome": "EA Sports FC 27",
       "generos": [
         "Esportes",
         "Simulação"
@@ -237,15 +237,15 @@
     },
     {
       "id": "Wx2YzAbCdEf",
-      "nome": "Counter-Strike 2",
+      "nome": "Slime Rancher 2",
       "generos": [
-        "Tiro",
-        "Ação",
-        "Competitivo"
+        "Casual",
+        "Mundo Aberto",
+        "Indie"
       ],
-      "classificação": "+16",
+      "classificação": "Livre",
       "modo_de_jogo": [
-        "Multiplayer"
+        "Singleplayer"
       ],
       "img": "",
       "img_gameplay": [],

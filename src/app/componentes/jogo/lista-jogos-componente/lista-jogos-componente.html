@@ -1,18 +1,14 @@
 <div class="container">
   <h1 class="titulo">Produtos</h1>
 
-  <!-- ===== Filtros =====
-         Quando forem ligar ao .ts, cada <select> pode receber um (change)
-         ou [(ngModel)]. Os "value" das opções já estão prontos para usar
-         como filtro no código. -->
-  <div class="filtros">
+  <div class="filtros filtro-ordenar">
     <div class="filtro">
-      <label for="categoria">Categoria</label>
-      <select id="categoria" name="categoria">
-        <option value="todas">Todas as categorias</option>
-        <option value="Games">Games</option>
-        <option value="Informática">Informática</option>
-        <option value="Acessórios">Acessórios</option>
+      <label for="genero">Gênero</label>
+      <select id="genero" name="genero" (change)="aoMudarGenero($event)">
+        <option value="todas">Todos</option>
+        @for (genero of generos; track genero) {
+        <option [value]="genero">{{ genero }}</option>
+        }
       </select>
     </div>
 
@@ -25,31 +21,15 @@
         <option value="acima-200">Acima de R$ 200</option>
       </select>
     </div>
-
-    <div class="filtro filtro-ordenar">
-      <label for="ordenar">Ordenar por</label>
-      <select id="ordenar" name="ordenar">
-        <option value="relevantes">Mais relevantes</option>
-        <option value="menor-preco">Menor preço</option>
-        <option value="maior-preco">Maior preço</option>
-        <option value="nome">Nome (A-Z)</option>
-      </select>
-    </div>
   </div>
 
-  <!-- ===== Contador =====
-         Depois: trocar o "6" pela quantidade vinda do .ts -->
-  <p class="contador">6 produtos</p>
+  <p class="contador">{{ jogosFiltrados.length }} produtos</p>
 
-  <!-- ===== Grade de produtos =====
-         Os 6 cards abaixo são fixos só para montar o visual.
-         Quando tiverem a lista no .ts, apaguem todos e deixem
-         só UM card dentro de um @for (o modelo está no fim do arquivo). -->
-  <div class="grade-produtos">
-    @for(jogo of jogos; track jogo.id) {
+<div class="grade-produtos">
+  @for (jogo of jogosFiltrados; track jogo.id) {
     <article class="card-produto">
       <div class="card-imagem">
-        <img [src]="jogo.img" alt="jogo.nome"/>
+        <img [src]="jogo.img" [alt]="jogo.nome" />
       </div>
       <div class="card-info">
         <h3>{{ jogo.nome }}</h3>
@@ -57,36 +37,12 @@
       </div>
       <button type="button" class="btn-card">Adicionar ao carrinho</button>
     </article>
-    }
-  </div>
-
-  <!-- ===== Nenhum resultado =====
-         Escondido por enquanto (atributo hidden).
-         Depois: mostrar com @if quando a lista filtrada estiver vazia. -->
-  <div class="vazio" hidden>
-    <p>Nenhum produto encontrado com esses filtros.</p>
-    <button type="button" class="btn-limpar">Limpar filtros</button>
-  </div>
+  }
 </div>
 
-<!-- ===== MODELO PARA QUANDO TIVEREM O .TS =====
-       (troque "produtos" pelo nome da lista de vocês)
-  
-    <div class="grade-produtos">
-      @for (produto of produtos; track produto.id) {
-        <article class="card-produto">
-          <div class="card-imagem">
-            <img [src]="produto.imagem" [alt]="produto.nome" />
-          </div>
-          <div class="card-info">
-            <span class="categoria">{{ produto.categoria }}</span>
-            <h3>{{ produto.nome }}</h3>
-            <strong class="preco">{{ produto.preco }}</strong>
-          </div>
-          <button type="button" class="btn-card" (click)="adicionarAoCarrinho(produto)">
-            Adicionar ao carrinho
-          </button>
-        </article>
-      }
-    </div>
-  -->
+@if (jogosFiltrados.length === 0) {
+  <div class="vazio">
+    <p>Nenhum produto encontrado com esses filtros.</p>
+    <button type="button" class="btn-limpar" (click)="limparFiltros()">Limpar filtros</button>
+  </div>
+}
