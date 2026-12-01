@@ -4,9 +4,10 @@ import { UsuarioLoginComponente } from './componentes/usuario/usuario-login-comp
 import { UsuarioCadastrarComponente } from './componentes/usuario/usuario-cadastrar-componente/usuario-cadastrar-componente';
 import { HeaderComponente } from './componentes/header/header';
 import { FooterComponente } from './componentes/footer/footer';
+import { ListaJogosComponente } from './componentes/jogo/lista-jogos-componente/lista-jogos-componente';
 
 @Component({
-  imports: [RouterOutlet, UsuarioLoginComponente, UsuarioCadastrarComponente, HeaderComponente, FooterComponente],
+  imports: [RouterOutlet, UsuarioLoginComponente, UsuarioCadastrarComponente, HeaderComponente, FooterComponente, ListaJogosComponente],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

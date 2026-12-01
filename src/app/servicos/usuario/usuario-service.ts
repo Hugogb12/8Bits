@@ -1,6 +1,6 @@
 import { inject, Service } from '@angular/core';
 import { Observable } from 'rxjs';
-import { Usuario } from '../Usuario';
+import { Usuario } from '../../Usuario';
 import { HttpClient } from '@angular/common/http';
 
 @Service()

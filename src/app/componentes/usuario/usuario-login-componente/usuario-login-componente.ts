@@ -2,7 +2,7 @@
 import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
-import { UsuarioService } from '../../../servicos/usuario.service';
+import { UsuarioService } from '../../../servicos/usuario/usuario-service';
 
 @Component({
   imports: [RouterLink, FormsModule],
@@ -13,15 +13,17 @@ import { UsuarioService } from '../../../servicos/usuario.service';
 export class UsuarioLoginComponente {
 
   public email: string = "";
-  public password: string = "";
+  public senha: string = "";
 
   private rota = inject(Router);
   private usuarioService = inject(UsuarioService);
 
+  mensagemErro = '';
+
   login() {
 
-    if (!this.email.trim() || !this.password.trim()) {
-      alert('O preenchimento do e-mail e da senha é obrigatório!');
+    if (!this.email.trim() || !this.senha.trim()) {
+      this.mensagemErro = 'O preenchimento do e-mail e da senha é obrigatório!';
       return;
     }
 
@@ -29,24 +31,22 @@ export class UsuarioLoginComponente {
       next: (usuarios) => {
 
         const usuarioEncontrado = usuarios.find(
-          usuario => usuario.senha === this.password //faz a comparação entre o usairo cadastrado e a senha dijitada
+          usuario => usuario.senha === this.senha
         );
 
         if (usuarioEncontrado) {
           alert('Login realizado com sucesso!');
-          this.rota.navigate(['/carros']); //Mudar a Rota depois pra Home
+          this.rota.navigate(['/']);
         } else {
-          alert('E-mail ou senha incorretos!');
+          this.mensagemErro = 'E-mail ou senha incorretos!';
         }
 
       },
-      error: (erro) => {
-        console.error('Erro ao realizar login:', erro);
-        alert('Não foi possível realizar o login.');
+      error: (err) => {
+        console.error('Erro ao realizar login:', err);
+        this.mensagemErro = 'Não foi possível realizar o login.';
       }
     });
 
   }
 }
-//[(ngModel)]="email"
-//[(ngModel)]="password"

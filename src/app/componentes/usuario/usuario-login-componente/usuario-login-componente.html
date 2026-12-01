@@ -12,9 +12,13 @@
 
     <div class="form-group">
       <label for="senha">Senha</label>
-      <input id="senha" name="senha" type="password" placeholder="Digite sua senha" autocomplete="current-password" [(ngModel)]="password"
+      <input id="senha" name="senha" type="password" placeholder="Digite sua senha" autocomplete="current-password" [(ngModel)]="senha"
         required />
     </div>
+
+    @if (mensagemErro) {
+      <p style="color: #dc2626; font-size: 0.9rem; margin: 8px 0;">{{ mensagemErro }}</p>
+    }
 
     <button type="submit" class="btn-submit">Entrar</button>
   </form>

@@ -12,13 +12,6 @@
       <span class="logo-texto">8bits</span>
     </a>
 
-    <!-- Navegação -->
-    <nav class="nav">
-      <a routerLink="/" routerLinkActive="ativo" [routerLinkActiveOptions]="{ exact: true }">Início</a>
-      <!-- <a routerLink="/produtos" routerLinkActive="ativo">Produtos</a>
-      <a routerLink="/promocoes" routerLinkActive="ativo"></a> -->
-    </nav>
-
     <!-- Busca -->
     <form class="busca" role="search" (submit)="buscar($event, termo.value)">
       <input #termo type="search" placeholder="Buscar produtos" aria-label="Buscar produtos" />
@@ -32,7 +25,7 @@
 
     <!-- Ações -->
     <div class="acoes">
-      <a routerLink="/login" class="acao">
+      <a routerLink="usuario/login" class="acao">
         <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="8" r="4" />
           <path d="M4 21v-1a8 8 0 0 1 16 0v1" />

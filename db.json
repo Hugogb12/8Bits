@@ -28,6 +28,8 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 600
     },
     {
@@ -43,6 +45,8 @@
         "Singleplayer",
         "Cooperative"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 67
     },
     {
@@ -57,6 +61,8 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 73.99
     },
     {
@@ -73,6 +79,8 @@
         "Cooperative",
         "Multiplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 199.99
     },
     {
@@ -89,6 +97,8 @@
         "Cooperative",
         "Multiplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 24.99
     },
     {
@@ -105,6 +115,8 @@
         "Cooperative",
         "Multiplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 229.9
     },
     {
@@ -120,6 +132,8 @@
         "Cooperative",
         "Multiplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 349
     },
     {
@@ -135,6 +149,8 @@
         "Singleplayer",
         "Cooperative"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 32.99
     },
     {
@@ -149,6 +165,8 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 249.5
     },
     {
@@ -165,6 +183,8 @@
         "Cooperative",
         "Multiplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 129
     },
     {
@@ -179,6 +199,8 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 46.99
     },
     {
@@ -193,6 +215,8 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 199
     },
     {
@@ -207,6 +231,8 @@
       "modo_de_jogo": [
         "Cooperative"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 199
     },
     {
@@ -221,6 +247,8 @@
       "modo_de_jogo": [
         "Multiplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 0
     },
     {
@@ -236,27 +264,27 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
+      "img": "",
+      "img_gameplay": [],
       "preco": 199.99
     }
   ],
   "compras": [
     {
-      "id_compra": "oQ-WQ5IPKgI",
+      "id": "oQ-WQ5IPKgI",
       "id_usuario": "3JPxNXul2-I",
       "id_jogo": "__6OlwJCyRU",
       "data_compra": "19/11/2026",
       "situacao": "Comprado",
-      "preco_pago": 490,
-      "id": "zqZZwzCbNVo"
+      "preco_pago": 490
     },
     {
-      "id_compra": "oAtjfzwudsI",
+      "id": "oAtjfzwudsI",
       "id_usuario": "3JPxNXul2-I",
       "id_jogo": "TgKocYIEEvI",
       "data_compra": null,
       "situacao": "Carrinho",
-      "preco_pago": 67,
-      "id": "NMJRJMeIvFY"
+      "preco_pago": 67
     }
   ]
 }

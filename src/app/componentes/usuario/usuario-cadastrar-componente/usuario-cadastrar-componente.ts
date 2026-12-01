@@ -1,7 +1,7 @@
-import { ChangeDetectorRef, Component, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
-import { UsuarioService } from '../../../servicos/usuario.service';
+import { UsuarioService } from '../../../servicos/usuario/usuario-service';
 import { Usuario } from '../../../Usuario';
 
 @Component({
@@ -12,13 +12,13 @@ import { Usuario } from '../../../Usuario';
 })
 export class UsuarioCadastrarComponente {
   private usuarioService = inject(UsuarioService);
-  private router = inject(Router)
-  
+  private router = inject(Router);
+
   usuario: Usuario = {
     nome: '',
     email: '',
     senha: '',
-    num_celular: null
+    num_celular: null,
   };
 
   confirmarSenha = '';
@@ -56,8 +56,7 @@ export class UsuarioCadastrarComponente {
       error: (err) => {
         console.error('Erro ao cadastrar:', err);
         this.mensagemErro = 'Erro ao conectar com o servidor.';
-      }
+      },
     });
   }
-
 }
