@@ -14,19 +14,21 @@
 
     <div class="filtro">
       <label for="preco">Faixa de preço</label>
-      <select id="preco" name="preco">
+
+      <select id="preco" name="preco" [(ngModel)]="faixaPreco" (change)="filtrarPorPreco()">
         <option value="todos">Todos os preços</option>
         <option value="ate-100">Até R$ 100</option>
         <option value="100-200">R$ 100 a R$ 200</option>
         <option value="acima-200">Acima de R$ 200</option>
       </select>
     </div>
+
   </div>
 
   <p class="contador">{{ jogosFiltrados.length }} produtos</p>
 
-<div class="grade-produtos">
-  @for (jogo of jogosFiltrados; track jogo.id) {
+  <div class="grade-produtos">
+    @for (jogo of jogosFiltrados; track jogo.id) {
     <article class="card-produto">
       <div class="card-imagem">
         <img [src]="jogo.img" [alt]="jogo.nome" />
@@ -37,12 +39,12 @@
       </div>
       <button type="button" class="btn-card">Adicionar ao carrinho</button>
     </article>
-  }
-</div>
+    }
+  </div>
 
-@if (jogosFiltrados.length === 0) {
+  @if (jogosFiltrados.length === 0) {
   <div class="vazio">
     <p>Nenhum produto encontrado com esses filtros.</p>
     <button type="button" class="btn-limpar" (click)="limparFiltros()">Limpar filtros</button>
   </div>
-}
+  }
