@@ -1,0 +1,205 @@
+:host {
+  display: block;
+  background: #f6f3fb;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #1c1530;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 40px 24px 0;
+}
+
+/* ===== Botões (padrão da loja) ===== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 22px;
+  border: 2px solid #241542;
+  box-shadow: 4px 4px 0 #241542;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.08s, box-shadow 0.08s, background 0.15s;
+}
+
+.btn:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0 0 0 #241542;
+}
+
+.btn-primario {
+  background: #6a2fc4;
+  color: #fff;
+}
+
+.btn-primario:hover {
+  background: #5a24ad;
+}
+
+/* ===== Hero ===== */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+  padding: 20px;
+  background: #ddd0fb;
+  border: 2px solid #241542;
+}
+
+.hero-texto {
+  padding: 16px 20px;
+}
+
+.etiqueta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #6a2fc4;
+}
+
+.hero h1 {
+  margin: 16px 0 20px;
+  font-family: 'Silkscreen', monospace;
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 1.15;
+  color: #241542;
+}
+
+.hero p {
+  margin: 0 0 28px;
+  font-size: 17px;
+}
+
+.hero-imagem {
+  aspect-ratio: 16 / 10;
+  background: #c9b8f3;
+  overflow: hidden;
+}
+
+.hero-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== Vitrine / Jogos em destaque ===== */
+.vitrine {
+  max-width: 1220px;
+  margin: 72px auto 0;
+  padding: 0 24px 64px;
+}
+
+.vitrine h2 {
+  margin: 0 0 24px;
+  font-family: 'Silkscreen', monospace;
+  font-size: 28px;
+  font-weight: 400;
+  color: #241542;
+}
+
+.grid-jogos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card-jogo {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 8px 12px;
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid #ddd3f3;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.card-jogo:hover {
+  transform: translateY(-3px);
+  box-shadow: 4px 4px 0 #ddd3f3;
+}
+
+.card-imagem {
+  aspect-ratio: 4 / 3;
+  background: #ece8f3;
+  overflow: hidden;
+}
+
+.card-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px 4px 4px;
+}
+
+.card-info h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1c1530;
+}
+
+.preco {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  color: #241542;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 1000px) {
+  .grid-jogos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    padding-top: 24px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .hero-texto {
+    padding: 8px 4px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .vitrine {
+    margin-top: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-jogos {
+    grid-template-columns: 1fr;
+  }
+
+  .vitrine h2 {
+    font-size: 22px;
+  }
+}

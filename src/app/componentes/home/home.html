@@ -1,12 +1,33 @@
+<!-- ===== Banner principal ===== -->
+<div class="container">
+  <section class="hero">
+    <div class="hero-texto">
+      <span class="etiqueta">Gamer &amp; Tech</span>
+      <h1>Bem-vindo<br>à 8bits!</h1>
+      <p>Games, tecnologia e nostalgia.</p>
+      <a routerlink="jogos" class="btn btn-primario">Ver jogos →</a>
+    </div>
+
+    <div class="hero-imagem">
+      <img src="/imagens/hero.png" alt="Controle retrô sobre pedestal roxo">
+    </div>
+  </section>
+</div>
+
 <section class="vitrine">
   <h2>Jogos em Destaque</h2>
   <div class="grid-jogos">
     @for (jogo of jogosDestaque; track jogo.id) {
-      <a href="" class="card-jogo">
-        <!-- <img [src]="jogo.capaUrl" [alt]="jogo.titulo" /> -->
+    <a href="" class="card-jogo">
+      <div class="card-imagem">
+        <img [src]="jogo.img" [alt]="jogo.nome" />
+      </div>
+      <div class="card-info">
         <h3>{{ jogo.nome }}</h3>
-        <p>{{ jogo.preco }}</p>
-      </a>
+        <p class="preco">{{ formatarPreco(jogo.preco) }}</p>
+        <button type="button" class="btn btn-primario">Adicionar ao carrinho</button>
+      </div>
+    </a>
     }
   </div>
 </section>

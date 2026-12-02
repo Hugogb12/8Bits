@@ -41,5 +41,15 @@ export class HomeComponente implements OnInit {
 
     return escolhidos;
   }
+
+  // 89.9 -> "R$ 89,90"
+  formatarPreco(valor: number): string {
+    return valor.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+  }
+
+  adicionarAoCarrinho(produto: Jogo) {
+    // depois você liga isso a um serviço de carrinho
+    console.log('Adicionado ao carrinho:', produto.nome);
+  }
   
 }

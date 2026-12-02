@@ -13,6 +13,13 @@
       "senha": "123456",
       "num_celular": null,
       "id": "zw1r4XCxUoE"
+    },
+    {
+      "nome": "Air",
+      "email": "airrabelo@gmail.com",
+      "senha": "123456",
+      "num_celular": null,
+      "id": "M1q93jeRG4U"
     }
   ],
   "jogos": [
@@ -28,8 +35,12 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/GTA VI CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/GTA VI gameplay 1.webp",
+        ".//public/img/GTA VI gameplay 2.webp",
+        ".//public/img/GTA VI gameplay 3.webp"
+      ],
       "preco": 600
     },
     {
@@ -45,8 +56,12 @@
         "Singleplayer",
         "Cooperative"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/CULT OF THE LAMB CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/CULT OF THE LAMB gameplay 1.webp",
+        ".//public/img/CULT OF THE LAMB gameplay 2.webp",
+        ".//public/img/CULT OF THE LAMB gameplay 3.webp"
+      ],
       "preco": 67
     },
     {
@@ -61,8 +76,12 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/HADES II CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/HADES II gameplay 1.webp",
+        ".//public/img/HADES II gameplay 2.webp",
+        ".//public/img/HADES II gameplay 3.webp"
+      ],
       "preco": 73.99
     },
     {
@@ -79,8 +98,12 @@
         "Cooperative",
         "Multiplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/BALDURS GATE 3 CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/BALDURS GATE 3 gameplay 1.webp",
+        ".//public/img/BALDURS GATE 3 gameplay 2.webp",
+        ".//public/img/BALDURS GATE 3 gameplay 3.webp"
+      ],
       "preco": 199.99
     },
     {
@@ -97,8 +120,12 @@
         "Cooperative",
         "Multiplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/STARDEW VALLEY CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/STARDEW VALLEY gameplay 1.webp",
+        ".//public/img/STARDEW VALLEY gameplay 2.webp",
+        ".//public/img/STARDEW VALLEY gameplay 3.webp"
+      ],
       "preco": 24.99
     },
     {
@@ -115,8 +142,12 @@
         "Cooperative",
         "Multiplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/ELDEN RING CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/ELDEN RING gameplay 1.webp",
+        ".//public/img/ELDEN RING gameplay 2.webp",
+        ".//public/img/ELDEN RING gameplay 3.webp"
+      ],
       "preco": 229.9
     },
     {
@@ -132,8 +163,12 @@
         "Cooperative",
         "Multiplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/EAFC 27 CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/EAFC 27 gameplay 1.webp",
+        ".//public/img/EAFC 27 gameplay 2.webp",
+        ".//public/img/EAFC 27 gameplay 3.webp"
+      ],
       "preco": 349
     },
     {
@@ -149,8 +184,12 @@
         "Singleplayer",
         "Cooperative"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/PORTAL 2 CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/PORTAL 2 gameplay 1.webp",
+        ".//public/img/PORTAL 2 gameplay 2.webp",
+        ".//public/img/PORTAL 2 gameplay 3.webp"
+      ],
       "preco": 32.99
     },
     {
@@ -165,8 +204,12 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/RESIDENT EVIL 4 REMAKE CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/RESIDENT EVIL 4 REMAKE gameplay 1.webp",
+        ".//public/img/RESIDENT EVIL 4 REMAKE gameplay 2.webp",
+        ".//public/img/RESIDENT EVIL 4 REMAKE gameplay 3.webp"
+      ],
       "preco": 249.5
     },
     {
@@ -183,8 +226,12 @@
         "Cooperative",
         "Multiplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/MINECRAFT CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/MINECRAFT gameplay 1.webp",
+        ".//public/img/MINECRAFT gameplay 2.webp",
+        ".//public/img/MINECRAFT gameplay 3.webp"
+      ],
       "preco": 129
     },
     {
@@ -199,8 +246,12 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/HOLLOW KNIGHT CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/HOLLOW KNIGHT gameplay 1.webp",
+        ".//public/img/HOLLOW KNIGHT gameplay 2.webp",
+        ".//public/img/HOLLOW KNIGHT gameplay 3.webp"
+      ],
       "preco": 46.99
     },
     {
@@ -215,8 +266,12 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/CITIES SKYLINES II CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/CITIES SKYLINES II gameplay 1.webp",
+        ".//public/img/CITIES SKYLINES II gameplay 2.webp",
+        ".//public/img/CITIES SKYLINES II gameplay 3.webp"
+      ],
       "preco": 199
     },
     {
@@ -231,8 +286,12 @@
       "modo_de_jogo": [
         "Cooperative"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/IT TAKES TWO CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/IT TAKES TWO gameplay 1.webp",
+        ".//public/img/IT TAKES TWO gameplay 2.webp",
+        ".//public/img/IT TAKES TWO gameplay 3.webp"
+      ],
       "preco": 199
     },
     {
@@ -247,9 +306,13 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
-      "preco": 0
+      "img": ".//public/img/SLIME RANCHER 2 CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/SLIME RANCHER 2 gameplay 1.webp",
+        ".//public/img/SLIME RANCHER 2 gameplay 2.webp",
+        ".//public/img/SLIME RANCHER 2 gameplay 3.webp"
+      ],
+      "preco": 90
     },
     {
       "id": "Kl3MnOpQrSt",
@@ -264,8 +327,12 @@
       "modo_de_jogo": [
         "Singleplayer"
       ],
-      "img": "",
-      "img_gameplay": [],
+      "img": ".//public/img/CYBERPUNK CAPA.webp",
+      "img_gameplay": [
+        ".//public/img/CYBERPUNK gameplay 1.webp",
+        ".//public/img/CYBERPUNK gameplay 2.webp",
+        ".//public/img/CYBERPUNK gameplay 3.webp"
+      ],
       "preco": 199.99
     }
   ],
@@ -286,5 +353,6 @@
       "situacao": "Carrinho",
       "preco_pago": 67
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
