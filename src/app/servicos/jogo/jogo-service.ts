@@ -1,11 +1,11 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Service } from '@angular/core';
-import { Jogo } from '../../Jogo';
+import { Jogo } from '../../interfaces/Jogo';
 import { map, Observable } from 'rxjs';
 
 @Service()
 export class JogoService {
-  urlAPI = "http://localhost:3000/jogos";
+  urlAPI = 'http://localhost:3000/jogos';
   private http = inject(HttpClient);
 
   listarJogos(ids?: string[]): Observable<Jogo[]> {
@@ -16,7 +16,7 @@ export class JogoService {
         }
         const idsSet = new Set(ids);
         return jogos.filter((jogo) => idsSet.has(String(jogo.id)));
-      })
+      }),
     );
   }
 }

@@ -1,15 +1,16 @@
 import { ChangeDetectorRef, Component, inject, OnInit } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { JogoService } from '../../servicos/jogo/jogo-service';
-import { Jogo } from '../../Jogo';
+import { Jogo } from '../../interfaces/Jogo';
+import { HeaderComponente } from '../header/header';
+import { FooterComponente } from '../footer/footer';
 
 @Component({
-  imports: [RouterLink],
+  imports: [RouterLink, HeaderComponente, FooterComponente],
   selector: 'app-home',
   styleUrl: './home.css',
   templateUrl: './home.html',
 })
-
 export class HomeComponente implements OnInit {
   private jogoService = inject(JogoService);
   private cdr = inject(ChangeDetectorRef);
@@ -51,5 +52,4 @@ export class HomeComponente implements OnInit {
     // depois você liga isso a um serviço de carrinho
     console.log('Adicionado ao carrinho:', produto.nome);
   }
-  
 }

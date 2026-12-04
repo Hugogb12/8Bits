@@ -8,11 +8,16 @@ import { UsuarioItemComponente } from './componentes/usuario/usuario-item-compon
 import { ComprasCarrinhoComponente } from './componentes/compra/compras-carrinho-componente/compras-carrinho-componente';
 
 export const routes: Routes = [
-    {path: '', component: HomeComponente},
-    {path: 'usuario/login', component: UsuarioLoginComponente},
-    {path: 'usuario/cadastrar', component: UsuarioCadastrarComponente},
-    {path: 'usuario/{id_usuario}', component: UsuarioItemComponente},
-    {path: 'jogos', component: ListaJogosComponente},
-    {path: 'jogos/{id_jogo}', component: JogoItemComponente},
-    {path: 'carrinho', component: ComprasCarrinhoComponente}
+  {
+    path: '',
+    redirectTo: 'usuario/login',
+    pathMatch: 'full',
+  },
+  { path: 'usuario/login', component: UsuarioLoginComponente },
+  { path: 'usuario/cadastrar', component: UsuarioCadastrarComponente },
+  { path: 'home', component: HomeComponente },
+  { path: 'jogos', component: ListaJogosComponente },
+  { path: 'usuario/:id', component: UsuarioItemComponente },
+  { path: 'carrinho/:usr_id', component: ComprasCarrinhoComponente },
+  { path: 'jogos/:id', component: JogoItemComponente }
 ];

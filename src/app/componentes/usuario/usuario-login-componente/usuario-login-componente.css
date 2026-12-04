@@ -1,12 +1,14 @@
 /* ===== Página (centraliza o card) ===== */
 :host {
+  box-sizing: border-box;
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  padding: 88px 16px;
+  padding: 64px 16px;
   background: #f6f3fb;
   font-family: 'Inter', system-ui, sans-serif;
   color: #1c1530;
+  min-height: 100dvh;
 }
 
 /* ===== Card ===== */

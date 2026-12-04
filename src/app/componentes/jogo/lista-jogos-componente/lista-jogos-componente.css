@@ -84,14 +84,14 @@
 }
 
 /* ===== Grade ===== */
-.grade-produtos {
+.grade-jogos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
 /* ===== Card ===== */
-.card-produto {
+.card-jogo {
   display: flex;
   flex-direction: column;
   padding: 10px 10px 14px;
@@ -102,7 +102,7 @@
     box-shadow 0.15s;
 }
 
-.card-produto:hover {
+.card-jogo:hover {
   transform: translateY(-3px);
   box-shadow: 4px 4px 0 #ddd3f3;
 }

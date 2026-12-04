@@ -1,11 +1,14 @@
 import { ChangeDetectorRef, Component, inject, OnInit } from '@angular/core';
 import { CompraService } from '../../../servicos/compra/compra-service';
-import { Compra } from '../../../Compra';
-import { Jogo } from '../../../Jogo';
+import { Compra } from '../../../interfaces/Compra';
+import { Jogo } from '../../../interfaces/Jogo';
 import { JogoService } from '../../../servicos/jogo/jogo-service';
+import { RouterLink } from '@angular/router';
+import { HeaderComponente } from '../../header/header';
+import { FooterComponente } from '../../footer/footer';
 
 @Component({
-  imports: [],
+  imports: [RouterLink, HeaderComponente, FooterComponente],
   selector: 'app-compras-carrinho',
   styleUrl: './compras-carrinho-componente.css',
   templateUrl: './compras-carrinho-componente.html',
@@ -28,5 +31,4 @@ export class ComprasCarrinhoComponente implements OnInit {
       });
     });
   }
-
 }

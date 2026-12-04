@@ -1,3 +1,5 @@
+<app-header></app-header>
+
 <div class="container">
   <h1 class="titulo">Jogos</h1>
 
@@ -27,9 +29,9 @@
 
   <p class="contador">{{ jogosFiltrados.length }} jogos</p>
 
-  <div class="grade-produtos">
+  <div class="grade-jogos">
     @for (jogo of jogosFiltrados; track jogo.id) {
-    <article class="card-produto">
+    <article class="card-jogo">
       <div class="card-imagem">
         <img [src]="jogo.img" [alt]="jogo.nome" />
       </div>
@@ -48,3 +50,6 @@
     <button type="button" class="btn-limpar" (click)="limparFiltros()">Limpar filtros</button>
   </div>
   }
+</div>
+
+<app-footer></app-footer>

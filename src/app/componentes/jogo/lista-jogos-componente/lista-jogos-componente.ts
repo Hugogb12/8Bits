@@ -1,11 +1,13 @@
 import { ChangeDetectorRef, Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { JogoService } from '../../../servicos/jogo/jogo-service';
-import { Jogo } from '../../../Jogo';
+import { Jogo } from '../../../interfaces/Jogo';
 import { FormsModule } from '@angular/forms';
+import { HeaderComponente } from '../../header/header';
+import { FooterComponente } from '../../footer/footer';
 
 @Component({
-  imports: [RouterLink, FormsModule],
+  imports: [RouterLink, FormsModule, HeaderComponente, FooterComponente],
   selector: 'app-lista-jogos-componente',
   styleUrl: './lista-jogos-componente.css',
   templateUrl: './lista-jogos-componente.html',
@@ -45,8 +47,7 @@ export class ListaJogosComponente {
   aplicarFiltros(): void {
     this.jogosFiltrados = this.jogos.filter((jogo) => {
       const bateGenero =
-        this.generoSelecionado === 'todos' ||
-        (jogo.generos ?? []).includes(this.generoSelecionado);
+        this.generoSelecionado === 'todos' || (jogo.generos ?? []).includes(this.generoSelecionado);
 
       const preco = Number(jogo.preco);
       let batePreco = true;
@@ -78,4 +79,3 @@ export class ListaJogosComponente {
     this.aplicarFiltros();
   }
 }
-

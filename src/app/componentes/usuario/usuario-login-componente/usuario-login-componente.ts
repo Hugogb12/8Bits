@@ -3,9 +3,11 @@ import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { UsuarioService } from '../../../servicos/usuario/usuario-service';
+import { HeaderComponente } from '../../header/header';
+import { FooterComponente } from '../../footer/footer';
 
 @Component({
-  imports: [RouterLink, FormsModule],
+  imports: [RouterLink, FormsModule, HeaderComponente, FooterComponente],
   selector: 'app-usuario-login',
   styleUrl: './usuario-login-componente.css',
   templateUrl: './usuario-login-componente.html',
@@ -36,7 +38,7 @@ export class UsuarioLoginComponente {
 
         if (usuarioEncontrado) {
           alert('Login realizado com sucesso!');
-          this.rota.navigate(['/']);
+          this.rota.navigate(['home']);
         } else {
           this.mensagemErro = 'E-mail ou senha incorretos!';
         }

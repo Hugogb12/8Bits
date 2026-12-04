@@ -2,10 +2,12 @@ import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { UsuarioService } from '../../../servicos/usuario/usuario-service';
-import { Usuario } from '../../../Usuario';
+import { Usuario } from '../../../interfaces/Usuario';
+import { HeaderComponente } from '../../header/header';
+import { FooterComponente } from '../../footer/footer';
 
 @Component({
-  imports: [RouterLink, FormsModule],
+  imports: [RouterLink, FormsModule, HeaderComponente, FooterComponente],
   selector: 'app-usuario-cadastrar',
   styleUrl: './usuario-cadastrar-componente.css',
   templateUrl: './usuario-cadastrar-componente.html',

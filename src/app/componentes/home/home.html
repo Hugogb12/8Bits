@@ -1,3 +1,5 @@
+<app-header></app-header>
+
 <!-- ===== Banner principal ===== -->
 <div class="container">
   <section class="hero">
@@ -16,18 +18,22 @@
 
 <section class="vitrine">
   <h2>Jogos em Destaque</h2>
-  <div class="grid-jogos">
+  <div class="grade-jogos">
     @for (jogo of jogosDestaque; track jogo.id) {
-    <a href="" class="card-jogo">
-      <div class="card-imagem">
-        <img [src]="jogo.img" [alt]="jogo.nome" />
-      </div>
-      <div class="card-info">
-        <h3>{{ jogo.nome }}</h3>
-        <p class="preco">{{ formatarPreco(jogo.preco) }}</p>
-        <button type="button" class="btn-card">Adicionar ao carrinho</button>
-      </div>
-    </a>
+    <article class="card-jogo">
+      <a href="">
+        <div class="card-imagem">
+          <img [src]="jogo.img" [alt]="jogo.nome" />
+        </div>
+        <div class="card-info">
+          <h3>{{ jogo.nome }}</h3>
+          <strong class="preco">{{ formatarPreco(jogo.preco) }}</strong>
+        </div>
+      </a>
+      <button type="button" class="btn-card">Adicionar ao carrinho</button>
+    </article>
     }
   </div>
 </section>
+
+<app-footer></app-footer>
