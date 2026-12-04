@@ -1,0 +1,11 @@
+@for(jogo of jogosCarrinho; track jogo.id) {
+  <article class="card-produto">
+    <div class="card-imagem">
+      <img [src]="jogo.img" [alt]="jogo.nome" />
+    </div>
+    <div class="card-info">
+      <h3>{{ jogo.nome }}</h3>
+      <strong class="preco">R$ {{ jogo.preco }}</strong>
+    </div>
+  </article>
+}

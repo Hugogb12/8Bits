@@ -78,55 +78,19 @@
   background: #6a2fc4;
 }
 
-/* ---------- Busca ---------- */
-.busca {
+/* ---------- Ações (Jogos / Entrar / Carrinho) ---------- */
+.jogos {
   margin-left: auto;
-  display: flex;
-  align-items: center;
-  width: 284px;
-  height: 44px;
-  padding: 0 8px 0 16px;
-  background: #fff;
-  border: 1px solid #d4cbe6;
-  transition: border-color 0.15s, box-shadow 0.15s;
+  margin-right: -48px;
+  padding-right: 24px;
 }
 
-.busca:focus-within {
-  border-color: #6a2fc4;
-  box-shadow: 0 0 0 3px rgba(106, 47, 196, 0.15);
-}
-
-.busca input {
-  flex: 1;
-  min-width: 0;
-  border: 0;
-  outline: 0;
-  background: transparent;
-  font: inherit;
-  font-size: 14px;
-  color: #1c1530;
-}
-
-.busca input::placeholder {
-  color: #6f6785;
-}
-
-.busca button {
-  display: flex;
-  padding: 6px;
-  border: 0;
-  background: none;
-  color: #1c1530;
-  cursor: pointer;
-}
-
-/* ---------- Ações (Entrar / Carrinho) ---------- */
 .acoes {
   display: flex;
   align-items: center;
   gap: 40px;
   height: 34px;
-  padding-left: 26px;
+  padding-left: 24px;
   border-left: 1px solid #ddd3f3;
 }
 
@@ -167,6 +131,10 @@
 
   .nav {
     gap: 20px;
+  }
+
+  .jogos {
+    padding-right: 0;
   }
 
   .acoes {

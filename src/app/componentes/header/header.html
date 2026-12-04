@@ -12,29 +12,18 @@
       <span class="logo-texto">8bits</span>
     </a>
 
-    <!-- Busca -->
-    <form class="busca" role="search" (submit)="buscar($event, termo.value)">
-      <input #termo type="search" placeholder="Buscar produtos" aria-label="Buscar produtos" />
-      <button type="submit" aria-label="Buscar">
-        <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="11" cy="11" r="7" />
-          <line x1="21" y1="21" x2="16.65" y2="16.65" />
-        </svg>
-      </button>
-    </form>
-
     <!-- Ações -->
-    <div class="acoes">
-      <a routerLink="jogos" class="acao">
-        <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
-  <rect x="2" y="6" width="20" height="12" rx="4" />
-  <path d="M6 12h4M8 10v4" />
-  <circle cx="15" cy="11" r="1" />
-  <circle cx="17.5" cy="13" r="1" />
-</svg>
-        Jogos
-      </a>
+    <a routerLink="jogos" class="jogos acao">
+      <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="2" y="6" width="20" height="12" rx="4" />
+        <path d="M6 12h4M8 10v4" />
+        <circle cx="15" cy="11" r="1" />
+        <circle cx="17.5" cy="13" r="1" />
+      </svg>
+      Jogos
+    </a>
 
+    <div class="acoes">
       <a routerLink="usuario/login" class="acao">
         <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="8" r="4" />
@@ -43,7 +32,7 @@
         Entrar
       </a>
 
-      <a routerLink="/carrinho" class="acao">
+      <a routerLink="carrinho" class="acao">
         <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.3a1 1 0 0 0 1-.8L21 7H6" />
           <circle cx="9" cy="20" r="1.3" />

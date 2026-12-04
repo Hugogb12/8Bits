@@ -1,11 +1,11 @@
 <div class="container">
-  <h1 class="titulo">Produtos</h1>
+  <h1 class="titulo">Jogos</h1>
 
   <div class="filtros filtro-ordenar">
     <div class="filtro">
       <label for="genero">Gênero</label>
-      <select id="genero" name="genero" (change)="aoMudarGenero($event)">
-        <option value="todas">Todos</option>
+      <select id="genero" name="genero" [(ngModel)]="generoSelecionado" (change)="filtrarPorGenero()">
+        <option value="todos">Todos</option>
         @for (genero of generos; track genero) {
         <option [value]="genero">{{ genero }}</option>
         }
@@ -15,8 +15,8 @@
     <div class="filtro">
       <label for="preco">Faixa de preço</label>
 
-      <select id="preco" name="preco" [(ngModel)]="faixaPreco" (change)="filtrarPorPreco()">
-        <option value="todos">Todos os preços</option>
+      <select id="preco" name="preco" [(ngModel)]="faixaPrecoSelecionada" (change)="filtrarPorPreco()">
+        <option value="todas">Todos os preços</option>
         <option value="ate-100">Até R$ 100</option>
         <option value="100-200">R$ 100 a R$ 200</option>
         <option value="acima-200">Acima de R$ 200</option>
@@ -25,7 +25,7 @@
 
   </div>
 
-  <p class="contador">{{ jogosFiltrados.length }} produtos</p>
+  <p class="contador">{{ jogosFiltrados.length }} jogos</p>
 
   <div class="grade-produtos">
     @for (jogo of jogosFiltrados; track jogo.id) {

@@ -27,7 +27,7 @@ export class UsuarioLoginComponente {
       return;
     }
 
-    this.usuarioService.login(this.email).subscribe({
+    this.usuarioService.loginUsuario(this.email).subscribe({
       next: (usuarios) => {
 
         const usuarioEncontrado = usuarios.find(

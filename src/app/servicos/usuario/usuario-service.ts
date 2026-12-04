@@ -12,8 +12,16 @@ export class UsuarioService {
       return this.http.post<Usuario>(this.urlAPI, usuario)
     }
 
-    login(email: string): Observable<Usuario[]> {
+    loginUsuario(email: string): Observable<Usuario[]> {
       return this.http.get<Usuario[]>(`${this.urlAPI}?email=${email}`);
+    }
+
+    editarUsuario(usuario: Usuario): Observable<Usuario> {
+      return this.http.put<Usuario>(this.urlAPI, usuario);
+    }
+
+    excluirUsuario(id_usuario: string): Observable<Usuario> {
+      return this.http.delete<Usuario>(`${this.urlAPI}?id=${id_usuario}`);
     }
 }
 

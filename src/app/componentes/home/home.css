@@ -33,12 +33,24 @@
   box-shadow: 0 0 0 #241542;
 }
 
-.btn-primario {
+.btn-card {
+  height: 38px;
+  border: 2px solid #241542;
+  border-radius: 0;
   background: #6a2fc4;
+  box-shadow: 3px 3px 0 #241542;
   color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 0.08s,
+    box-shadow 0.08s,
+    background 0.15s;
 }
 
-.btn-primario:hover {
+.btn-card:hover {
   background: #5a24ad;
 }
 

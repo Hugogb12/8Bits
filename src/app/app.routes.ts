@@ -3,10 +3,16 @@ import { UsuarioLoginComponente } from './componentes/usuario/usuario-login-comp
 import { UsuarioCadastrarComponente } from './componentes/usuario/usuario-cadastrar-componente/usuario-cadastrar-componente';
 import { HomeComponente } from './componentes/home/home';
 import { ListaJogosComponente } from './componentes/jogo/lista-jogos-componente/lista-jogos-componente';
+import { JogoItemComponente } from './componentes/jogo/jogo-item-componente/jogo-item-componente';
+import { UsuarioItemComponente } from './componentes/usuario/usuario-item-componente/usuario-item-componente';
+import { ComprasCarrinhoComponente } from './componentes/compra/compras-carrinho-componente/compras-carrinho-componente';
 
 export const routes: Routes = [
     {path: '', component: HomeComponente},
     {path: 'usuario/login', component: UsuarioLoginComponente},
     {path: 'usuario/cadastrar', component: UsuarioCadastrarComponente},
-    {path: 'jogos', component: ListaJogosComponente}
+    {path: 'usuario/{id_usuario}', component: UsuarioItemComponente},
+    {path: 'jogos', component: ListaJogosComponente},
+    {path: 'jogos/{id_jogo}', component: JogoItemComponente},
+    {path: 'carrinho', component: ComprasCarrinhoComponente}
 ];
