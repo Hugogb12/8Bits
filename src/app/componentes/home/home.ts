@@ -1,5 +1,5 @@
 import { ChangeDetectorRef, Component, inject, OnInit } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { JogoService } from '../../servicos/jogo/jogo-service';
 import { Jogo } from '../../interfaces/Jogo';
 import { HeaderComponente } from '../header/header';
@@ -12,6 +12,8 @@ import { FooterComponente } from '../footer/footer';
   templateUrl: './home.html',
 })
 export class HomeComponente implements OnInit {
+  private route = inject(ActivatedRoute);
+  id = this.route.snapshot.paramMap.get('id');
   private jogoService = inject(JogoService);
   private cdr = inject(ChangeDetectorRef);
   jogos: Jogo[] = [];

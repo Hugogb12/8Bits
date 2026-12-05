@@ -38,7 +38,7 @@ export class UsuarioLoginComponente {
 
         if (usuarioEncontrado) {
           alert('Login realizado com sucesso!');
-          this.rota.navigate(['home']);
+          this.rota.navigate(['/home', usuarioEncontrado.id]);
         } else {
           this.mensagemErro = 'E-mail ou senha incorretos!';
         }

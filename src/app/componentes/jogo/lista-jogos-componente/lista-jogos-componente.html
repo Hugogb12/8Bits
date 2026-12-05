@@ -1,4 +1,4 @@
-<app-header></app-header>
+<app-header [id]="id"></app-header>
 
 <div class="container">
   <h1 class="titulo">Jogos</h1>
@@ -32,13 +32,15 @@
   <div class="grade-jogos">
     @for (jogo of jogosFiltrados; track jogo.id) {
     <article class="card-jogo">
-      <div class="card-imagem">
-        <img [src]="jogo.img" [alt]="jogo.nome" />
-      </div>
-      <div class="card-info">
-        <h3>{{ jogo.nome }}</h3>
-        <strong class="preco">R$ {{ jogo.preco }}</strong>
-      </div>
+      <a [routerLink]="['/jogos', id, jogo.id]">
+        <div class="card-imagem">
+          <img [src]="jogo.img" [alt]="jogo.nome" />
+        </div>
+        <div class="card-info">
+          <h3>{{ jogo.nome }}</h3>
+          <strong class="preco">R$ {{ jogo.preco }}</strong>
+        </div>
+      </a>
       <button type="button" class="btn-card">Adicionar ao carrinho</button>
     </article>
     }
@@ -52,4 +54,4 @@
   }
 </div>
 
-<app-footer></app-footer>
+<app-footer [id]="id"></app-footer>

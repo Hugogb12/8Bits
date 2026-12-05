@@ -1,5 +1,5 @@
-import { Component, inject } from '@angular/core';
-import { Router, RouterLink, RouterLinkActive } from '@angular/router';
+import { Component, Input } from '@angular/core';
+import { RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
   selector: 'app-header',
@@ -8,14 +8,5 @@ import { Router, RouterLink, RouterLinkActive } from '@angular/router';
   styleUrl: './header.css',
 })
 export class HeaderComponente {
-  private router = inject(Router);
-
-  buscar(evento: Event, termo: string) {
-    evento.preventDefault(); // impede o recarregamento da página
-    const busca = termo.trim();
-    if (!busca) return;
-
-    // vai para /produtos?busca=termo
-    this.router.navigate(['/produtos'], { queryParams: { busca } });
-  }
+  @Input() id: string | null = null;
 }

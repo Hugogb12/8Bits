@@ -1,5 +1,5 @@
 import { ChangeDetectorRef, Component, inject } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { JogoService } from '../../../servicos/jogo/jogo-service';
 import { Jogo } from '../../../interfaces/Jogo';
 import { FormsModule } from '@angular/forms';
@@ -13,6 +13,8 @@ import { FooterComponente } from '../../footer/footer';
   templateUrl: './lista-jogos-componente.html',
 })
 export class ListaJogosComponente {
+  private route = inject(ActivatedRoute);
+  id = this.route.snapshot.paramMap.get('id');
   private jogoService = inject(JogoService);
   private cdr = inject(ChangeDetectorRef);
 

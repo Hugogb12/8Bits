@@ -15,9 +15,9 @@ export const routes: Routes = [
   },
   { path: 'usuario/login', component: UsuarioLoginComponente },
   { path: 'usuario/cadastrar', component: UsuarioCadastrarComponente },
-  { path: 'home', component: HomeComponente },
-  { path: 'jogos', component: ListaJogosComponente },
+  { path: 'home/:id', component: HomeComponente },
+  { path: 'jogos/:id', component: ListaJogosComponente },
   { path: 'usuario/:id', component: UsuarioItemComponente },
-  { path: 'carrinho/:usr_id', component: ComprasCarrinhoComponente },
-  { path: 'jogos/:id', component: JogoItemComponente }
+  { path: 'carrinho/:id', component: ComprasCarrinhoComponente },
+  { path: 'jogos/:id/:id_jogo', component: JogoItemComponente }
 ];

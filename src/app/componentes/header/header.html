@@ -1,7 +1,7 @@
 <header class="header">
   <div class="container">
     <!-- Logo -->
-    <a routerLink="/" class="logo" aria-label="8bits - página inicial">
+    <a [routerLink]="['/home', id]" class="logo" aria-label="8bits - página inicial">
       <svg class="logo-icone" viewBox="0 0 30 30" aria-hidden="true">
         <rect x="10" y="0" width="10" height="10" />
         <rect x="0" y="10" width="10" height="10" />
@@ -13,7 +13,7 @@
     </a>
 
     <!-- Ações -->
-    <a routerLink="jogos" class="jogos acao">
+    <a [routerLink]="['/jogos', id]" class="jogos acao">
       <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
         <rect x="2" y="6" width="20" height="12" rx="4" />
         <path d="M6 12h4M8 10v4" />
@@ -24,7 +24,7 @@
     </a>
 
     <div class="acoes">
-      <a routerLink="usuario/login" class="acao">
+      <a [routerLink]="['/usuario', id]" class="acao">
         <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="8" r="4" />
           <path d="M4 21v-1a8 8 0 0 1 16 0v1" />
@@ -32,7 +32,7 @@
         Minha Conta
       </a>
 
-      <a routerLink="carrinho" class="acao">
+      <a [routerLink]="['/carrinho', id]" class="acao">
         <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M2 3h3l2.6 12.2a1 1 0 0 0 1 .8h9.3a1 1 0 0 0 1-.8L21 7H6" />
           <circle cx="9" cy="20" r="1.3" />
