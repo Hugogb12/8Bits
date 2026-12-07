@@ -91,6 +91,11 @@
 }
 
 /* ===== Card ===== */
+.link {
+  text-decoration: none;
+  color: inherit;
+}
+
 .card-jogo {
   display: flex;
   flex-direction: column;

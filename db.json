@@ -352,6 +352,22 @@
       "data_compra": null,
       "situacao": "Carrinho",
       "preco_pago": 67
+    },
+    {
+      "id": "oAtjfzwudsI",
+      "id_usuario": "zw1r4XCxUoE",
+      "id_jogo": "TgKocYIEEvI",
+      "data_compra": null,
+      "situacao": "Carrinho",
+      "preco_pago": 67
+    },
+    {
+      "id": "ajRR3oOO0_0",
+      "id_usuario": "3JPxNXul2-I",
+      "id_jogo": "Wx2YzAbCdEf",
+      "data_compra": null,
+      "situacao": "Carrinho",
+      "preco_pago": 90
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

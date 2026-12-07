@@ -32,7 +32,7 @@
   <div class="grade-jogos">
     @for (jogo of jogosFiltrados; track jogo.id) {
     <article class="card-jogo">
-      <a [routerLink]="['/jogos', id, jogo.id]">
+      <a class="link" [routerLink]="['/jogos', id, jogo.id]">
         <div class="card-imagem">
           <img [src]="jogo.img" [alt]="jogo.nome" />
         </div>

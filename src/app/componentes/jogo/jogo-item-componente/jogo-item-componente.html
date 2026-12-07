@@ -1,3 +1,164 @@
 <app-header [id]="id"></app-header>
-<p>jogo-item-componente works!</p>
+ 
+<!--
+  COMO USAR:
+  Tudo que está entre {{ }} vem do seu json.
+  Exemplo: {{ jogo.titulo }} mostra o campo "titulo" do jogo.
+  Se no seu json o campo tiver outro nome (ex: "nome"), troque aqui: {{ jogo.nome }}
+-->
+ 
+@if (jogo) {
+<main class="pagina-jogo">
+  <div class="container">
+ 
+    <!-- ================= TÍTULO ================= -->
+    <h1 class="titulo-pixel">{{ jogo.titulo }}</h1>
+ 
+    <section class="topo">
+ 
+      <!-- ================= GALERIA ================= -->
+      <!-- "imagens" no json é uma lista: ["img/1.jpg", "img/2.jpg", ...] -->
+      <!-- Carrossel: setas, clique na miniatura ou arraste para o lado (celular/touchpad) -->
+      <div class="galeria">
+        <div class="carrossel">
+ 
+          <!-- Trilho com todas as imagens lado a lado -->
+          <div class="carrossel-trilho" #trilho>
+            @for (imagem of jogo.imagens; track imagem) {
+              <img class="carrossel-slide" [src]="imagem" [alt]="jogo.titulo" />
+            }
+          </div>
+ 
+          <!-- Setas -->
+          <button
+            class="carrossel-seta seta-esquerda"
+            aria-label="Imagem anterior"
+            (click)="trilho.scrollBy({ left: -trilho.clientWidth, behavior: 'smooth' })"
+          >‹</button>
+          <button
+            class="carrossel-seta seta-direita"
+            aria-label="Próxima imagem"
+            (click)="trilho.scrollBy({ left: trilho.clientWidth, behavior: 'smooth' })"
+          >›</button>
+        </div>
+ 
+        <!-- Miniaturas: clicar leva o carrossel até a imagem -->
+        <div class="miniaturas">
+          @for (imagem of jogo.imagens; track imagem; let i = $index) {
+            <button
+              class="miniatura"
+              (click)="trilho.scrollTo({ left: i * trilho.clientWidth, behavior: 'smooth' })"
+            >
+              <img [src]="imagem" alt="" />
+            </button>
+          }
+        </div>
+      </div>
+ 
+      <!-- ================= CARD DE COMPRA ================= -->
+      <aside class="card-compra">
+        <div class="compra-topo">
+          <span class="rotulo">Chave digital</span>
+          <span class="status disponivel">Disponível</span>
+        </div>
+ 
+        <h2 class="nome-edicao">{{ jogo.edicao }}</h2>
+ 
+        <strong class="preco">R$ {{ jogo.preco }}</strong>
+        <p class="pagamento">
+          à vista no Pix<br />
+          ou parcele em até 3x no cartão
+        </p>
+ 
+        <button class="btn btn-primario">Comprar agora</button>
+        <button class="btn btn-secundario">Adicionar ao carrinho</button>
+ 
+        <dl class="lista-info">
+          <div><dt>Plataforma</dt><dd>{{ jogo.plataforma }}</dd></div>
+          <div><dt>Ativação</dt><dd>{{ jogo.ativacao }}</dd></div>
+          <div><dt>Região</dt><dd>{{ jogo.regiao }}</dd></div>
+          <div><dt>Categoria</dt><dd>{{ jogo.categoria }}</dd></div>
+        </dl>
+ 
+        <div class="aviso-entrega">
+          <strong>Entrega digital</strong>
+          <p>A chave é enviada após a confirmação do pagamento.</p>
+        </div>
+      </aside>
+    </section>
+ 
+    <!-- ================= ABAS ================= -->
+    <section class="abas">
+      <input type="radio" name="aba-jogo" id="aba-sobre" checked />
+      <input type="radio" name="aba-jogo" id="aba-info" />
+ 
+      <nav class="abas-menu">
+        <label for="aba-sobre">Sobre o jogo</label>
+        <label for="aba-info">Informações do produto</label>
+      </nav>
+ 
+      <div class="abas-grid">
+        <div class="abas-conteudo">
+ 
+          <!-- ----- Aba: Sobre o jogo ----- -->
+          <div class="aba aba-sobre">
+            <h2 class="titulo-secao">Sobre o jogo</h2>
+            <p class="descricao">{{ jogo.descricao }}</p>
+ 
+            <!-- "tags" no json é uma lista: ["Ação", "Aventura"] -->
+            <ul class="tags">
+              @for (tag of jogo.tags; track tag) {
+                <li>{{ tag }}</li>
+              }
+            </ul>
+ 
+            <dl class="ficha">
+              <div><dt>Desenvolvedora</dt><dd>{{ jogo.desenvolvedora }}</dd></div>
+              <div><dt>Distribuidora</dt><dd>{{ jogo.distribuidora }}</dd></div>
+              <div><dt>Idioma</dt><dd>{{ jogo.idioma }}</dd></div>
+            </dl>
+          </div>
+ 
+          <!-- ----- Aba: Informações do produto ----- -->
+          <div class="aba aba-info">
+            <h2 class="titulo-secao">Informações do produto</h2>
+            <dl class="tabela-info">
+              <div><dt>Produto</dt><dd>{{ jogo.edicao }}</dd></div>
+              <div><dt>Plataforma</dt><dd>{{ jogo.plataforma }}</dd></div>
+              <div><dt>Ativação</dt><dd>{{ jogo.ativacao }}</dd></div>
+              <div><dt>Região</dt><dd>{{ jogo.regiao }}</dd></div>
+              <div><dt>Categoria</dt><dd>{{ jogo.categoria }}</dd></div>
+              <div><dt>Lançamento</dt><dd>{{ jogo.lancamento }}</dd></div>
+            </dl>
+          </div>
+        </div>
+ 
+        <!-- ================= CLASSIFICAÇÃO ================= -->
+        <!-- "classificacao" no json: "L", "10", "12", "14", "16" ou "18" (a cor muda sozinha) -->
+        <aside class="card-classificacao">
+          <h3>Classificação indicativa</h3>
+ 
+          <div class="classificacao">
+            <span class="selo-idade" [attr.data-idade]="jogo.classificacao">{{ jogo.classificacao }}</span>
+            <div>
+              <strong>Não recomendado para menores de {{ jogo.classificacao }} anos</strong>
+            </div>
+          </div>
+ 
+          <div class="antes-comprar">
+            <h4>Antes de comprar</h4>
+            <p>
+              Este produto é uma chave digital para PC, não um jogo físico.
+              Requer conexão com a internet para ativação.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+ 
+  </div>
+</main>
+}
+ 
 <app-footer [id]="id"></app-footer>
+ 

@@ -1,3 +1,123 @@
-<app-header></app-header>
-<p>usuario-item-componente works!</p>
-<app-footer></app-footer>
+<app-header [id]="id"></app-header>
+
+<div class="container">
+  <h1 class="titulo">Minha conta</h1>
+
+  <div class="layout">
+    <!-- ===== Resumo do usuário (lateral) =====
+         Depois: trocar nome, e-mail e iniciais pelos dados do usuário logado -->
+    <aside class="perfil-resumo">
+      <div class="avatar" aria-hidden="true">{{ iniciais }}</div>
+      <h2 class="resumo-nome">{{ usuario.nome }}</h2>
+      <p class="resumo-email">{{ usuario.email }}</p>
+
+      <nav class="resumo-links">
+        <a routerLink="/perfil" class="ativo">Meus dados</a>
+        <a routerLink="/carrinho">Meu carrinho</a>
+      </nav>
+
+      <!-- Depois: (click)="sair()" -->
+      <button type="button" class="btn btn-secundario btn-sair">
+        <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+          <polyline points="16 17 21 12 16 7" />
+          <line x1="21" y1="12" x2="9" y2="12" />
+        </svg>
+        Sair da conta
+      </button>
+    </aside>
+
+    <div class="conteudo">
+      <!-- ===== Dados pessoais =====
+           Depois: (submit) ou (ngSubmit)="salvarDados()" no form
+           e preencher os "value" dos inputs com os dados do usuário -->
+      <section class="card">
+        <h2 class="card-titulo">Dados pessoais</h2>
+        <p class="card-descricao">Mantenha suas informações atualizadas.</p>
+
+        <form class="form-grid">
+          <div class="form-group form-group-inteiro">
+            <label for="nome">Nome completo</label>
+            <input id="nome" name="nome" type="text" value="usuario.nome" autocomplete="name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" value="usuario.email" autocomplete="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" type="tel" placeholder="usuario.telefone" autocomplete="tel" />
+          </div>
+
+          <div class="form-acoes form-group-inteiro">
+            <!-- Depois: (click)="cancelarEdicao()" -->
+            <button type="reset" class="btn btn-secundario">Cancelar</button>
+            <button type="submit" class="btn btn-primario">Salvar alterações</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- ===== Alterar senha =====
+           Depois: (submit)="alterarSenha()" no form -->
+      <section class="card">
+        <h2 class="card-titulo">Alterar senha</h2>
+        <p class="card-descricao">Use pelo menos 6 caracteres.</p>
+
+        <form class="form-grid">
+          <div class="form-group form-group-inteiro">
+            <label for="senhaAtual">Senha atual</label>
+            <input id="senhaAtual" name="senhaAtual" type="password" autocomplete="current-password" required />
+          </div>
+
+          <div class="form-group">
+            <label for="novaSenha">Nova senha</label>
+            <input id="novaSenha" name="novaSenha" type="password" autocomplete="new-password" required />
+          </div>
+
+          <div class="form-group">
+            <label for="confirmarSenha">Confirmar nova senha</label>
+            <input id="confirmarSenha" name="confirmarSenha" type="password" autocomplete="new-password" required />
+          </div>
+
+          <!-- Depois: mostrar com @if quando houver erro -->
+          <p class="mensagem-erro form-group-inteiro" role="alert" hidden>As senhas não coincidem.</p>
+
+          <div class="form-acoes form-group-inteiro">
+            <button type="submit" class="btn btn-primario">Atualizar senha</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- ===== Excluir conta ===== -->
+      <section class="card card-perigo">
+        <h2 class="card-titulo">Excluir conta</h2>
+        <p class="card-descricao">
+          Ao excluir sua conta, seus dados e seu carrinho serão apagados permanentemente.
+          Essa ação não pode ser desfeita.
+        </p>
+
+        <!-- Depois: (click)="modalExcluir.showModal()" para abrir a confirmação -->
+        <button type="button" class="btn btn-perigo">Excluir minha conta</button>
+      </section>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Modal de confirmação =====
+     <dialog> já começa fechado. Para abrir pelo template:
+       1. coloque #modalExcluir aqui no <dialog>
+       2. no botão "Excluir minha conta": (click)="modalExcluir.showModal()"
+       3. no "Cancelar": (click)="modalExcluir.close()"
+       4. no "Sim, excluir": (click)="excluirConta()" -->
+<dialog class="modal">
+  <h2>Excluir conta?</h2>
+  <p>Tem certeza? Todos os seus dados serão apagados e não será possível recuperá-los.</p>
+  <div class="modal-acoes">
+    <button type="button" class="btn btn-secundario">Cancelar</button>
+    <button type="button" class="btn btn-perigo">Sim, excluir</button>
+  </div>
+</dialog>
+
+<app-footer [id]="id"></app-footer>
