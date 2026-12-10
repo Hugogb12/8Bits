@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, ElementRef, inject, ViewChild } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { UsuarioService } from '../../../servicos/usuario/usuario-service';
@@ -15,6 +15,7 @@ import { FooterComponente } from '../../footer/footer';
 export class UsuarioCadastrarComponente {
   private usuarioService = inject(UsuarioService);
   private router = inject(Router);
+  @ViewChild('modalCadastro') modalCadastro?: ElementRef<HTMLDialogElement>;
 
   usuario: Usuario = {
     nome: '',
@@ -52,13 +53,17 @@ export class UsuarioCadastrarComponente {
 
     this.usuarioService.criarUsuario(this.usuario).subscribe({
       next: () => {
-        alert('Usuário cadastrado com sucesso!');
-        this.router.navigate(['/usuario/login']);
+        this.modalCadastro?.nativeElement.showModal();
       },
       error: (err) => {
         console.error('Erro ao cadastrar:', err);
         this.mensagemErro = 'Erro ao conectar com o servidor.';
       },
     });
+  }
+
+  irParaLogin(): void {
+    this.modalCadastro?.nativeElement.close();
+    this.router.navigate(['/usuario/login']);
   }
 }

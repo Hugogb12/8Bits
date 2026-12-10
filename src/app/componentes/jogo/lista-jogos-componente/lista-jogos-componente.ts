@@ -1,4 +1,4 @@
-import { ChangeDetectorRef, Component, inject, OnInit } from '@angular/core';
+import { ChangeDetectorRef, Component, ElementRef, inject, OnInit, ViewChild } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { JogoService } from '../../../servicos/jogo/jogo-service';
 import { CompraService } from '../../../servicos/compra/compra-service';
@@ -20,6 +20,11 @@ export class ListaJogosComponente implements OnInit {
   private jogoService = inject(JogoService);
   private compraService = inject(CompraService);
   private cdr = inject(ChangeDetectorRef);
+  @ViewChild('modalCarrinho') modalCarrinho?: ElementRef<HTMLDialogElement>;
+  modalTitulo = '';
+  modalMensagem = '';
+  modalStatus: 'sucesso' | 'aviso' | 'erro' = 'sucesso';
+
 
   jogos: Jogo[] = [];
   generos: Set<string> = new Set<string>();
@@ -84,9 +89,25 @@ export class ListaJogosComponente implements OnInit {
     this.aplicarFiltros();
   }
 
+  private abrirModal(
+    titulo: string,
+    mensagem: string,
+    status: 'sucesso' | 'aviso' | 'erro' = 'sucesso',
+  ): void {
+    this.modalTitulo = titulo;
+    this.modalMensagem = mensagem;
+    this.modalStatus = status;
+    this.cdr.detectChanges();
+    this.modalCarrinho?.nativeElement.showModal();
+  }
+
+  fecharModal(): void {
+    this.modalCarrinho?.nativeElement.close();
+  }
+
   adicionarAoCarrinho(jogo: Jogo): void {
     if (!this.id) {
-      alert('Faça login para adicionar jogos ao carrinho.');
+      this.abrirModal('Login necessário', 'Faça login para adicionar jogos ao carrinho.', 'aviso');
       return;
     }
 
@@ -99,7 +120,7 @@ export class ListaJogosComponente implements OnInit {
         const jaNoCarrinho = itens.some((item) => String(item.id_jogo) === String(jogo.id));
 
         if (jaNoCarrinho) {
-          alert(`${jogo.nome} já está no seu carrinho!`);
+          this.abrirModal('Jogo já no carrinho', `${jogo.nome} já está no seu carrinho!`, 'aviso');
           return;
         }
 
@@ -113,18 +134,32 @@ export class ListaJogosComponente implements OnInit {
 
         this.compraService.adicionarAoCarrinho(novaCompra).subscribe({
           next: () => {
-            alert(`${jogo.nome} adicionado ao carrinho!`);
+            this.abrirModal(
+              'Adicionado ao carrinho!',
+              `${jogo.nome} foi adicionado ao seu carrinho.`,
+              'sucesso',
+            );
           },
           error: (err) => {
             console.error('Erro ao adicionar ao carrinho:', err);
-            alert('Não foi possível adicionar o jogo ao carrinho.');
+            this.abrirModal(
+              'Erro ao adicionar',
+              'Não foi possível adicionar o jogo ao carrinho.',
+              'erro',
+            );
           },
         });
       },
       error: (err) => {
         console.error('Erro ao verificar carrinho:', err);
-        alert('Erro ao conectar com o servidor.');
+        this.abrirModal('Erro de conexão', 'Erro ao conectar com o servidor.', 'erro');
       },
     });
+  }
+
+
+  // 89.9 -> "R$ 89,90"
+  formatarPreco(valor: number): string {
+    return valor.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
   }
 }

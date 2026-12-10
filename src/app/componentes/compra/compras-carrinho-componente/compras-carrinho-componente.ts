@@ -1,4 +1,4 @@
-import { ChangeDetectorRef, Component, inject, OnInit } from '@angular/core';
+import { ChangeDetectorRef, Component, ElementRef, inject, OnInit, ViewChild } from '@angular/core';
 import { CompraService } from '../../../servicos/compra/compra-service';
 import { Compra } from '../../../interfaces/Compra';
 import { Jogo } from '../../../interfaces/Jogo';
@@ -6,10 +6,9 @@ import { JogoService } from '../../../servicos/jogo/jogo-service';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { HeaderComponente } from '../../header/header';
 import { FooterComponente } from '../../footer/footer';
-import { CurrencyPipe } from '@angular/common';
 
 @Component({
-  imports: [RouterLink, HeaderComponente, FooterComponente, CurrencyPipe],
+  imports: [RouterLink, HeaderComponente, FooterComponente],
   selector: 'app-compras-carrinho',
   styleUrl: './compras-carrinho-componente.css',
   templateUrl: './compras-carrinho-componente.html',
@@ -21,33 +20,96 @@ export class ComprasCarrinhoComponente implements OnInit {
   private jogoService = inject(JogoService);
   private cdr = inject(ChangeDetectorRef);
   carrinho: Compra[] = [];
-  jogosCarrinho: Jogo[] = [];
+  jogosCarrinho = new Map<string, Jogo>();
   total = 0;
+  @ViewChild('modalCompra') modalCompra?: ElementRef<HTMLDialogElement>;
 
   ngOnInit(): void {
-  if (!this.id) {
-    return;
-  }
-
-  this.compraService.buscarItensCarrinho(this.id).subscribe((dado) => {
-    this.carrinho = dado;
-
-    const idsJogos = (dado ?? []).map((item) => String(item.id_jogo));
-
-    if (idsJogos.length === 0) {
-      this.jogosCarrinho = [];
-      this.total = 0;
-      this.cdr.detectChanges();
+    if (!this.id) {
       return;
     }
 
-    this.jogoService.listarJogos(idsJogos).subscribe((jogos) => {
-      this.jogosCarrinho = jogos;
+    this.compraService.buscarItensCarrinho(this.id).subscribe((dado) => {
+      this.carrinho = dado;
+      this.jogosCarrinho.clear();
 
-      this.total = jogos.reduce((soma, jogo) => soma + Number(jogo.preco), 0);
+      if (dado.length === 0) {
+        this.total = 0;
+        this.cdr.detectChanges();
+        return;
+      }
 
-      this.cdr.detectChanges();
+      const idsJogos = (dado ?? []).map((item) => String(item.id_jogo));
+
+      this.jogoService.listarJogos(idsJogos).subscribe((jogos) => {
+        const mapaJogos = new Map<string, Jogo>();
+        for (const jogo of jogos) {
+          mapaJogos.set(String(jogo.id), jogo);
+        }
+
+        for (const compra of dado) {
+          const jogoEncontrado = mapaJogos.get(String(compra.id_jogo));
+          if (jogoEncontrado && compra.id !== undefined) {
+            this.jogosCarrinho.set(String(compra.id), jogoEncontrado);
+            this.total += jogoEncontrado.preco;
+          }
+        }
+
+        this.cdr.detectChanges();
+      });
     });
-  });
-}
+  }
+
+  removerDoCarrinho(idCompra: string): void {
+    this.compraService.removerDoCarrinho(idCompra).subscribe({
+      next: () => {
+        this.jogosCarrinho.delete(idCompra);
+        this.carrinho = this.carrinho.filter((item) => String(item.id) !== String(idCompra));
+        this.recalcularTotal();
+        this.cdr.detectChanges();
+      },
+      error: (err) => {
+        console.error('Erro ao remover item do carrinho:', err);
+      },
+    });
+  }
+
+  private recalcularTotal(): void {
+    let soma = 0;
+    for (const jogo of this.jogosCarrinho.values()) {
+      soma += Number(jogo.preco) || 0;
+    }
+    this.total = soma;
+  }
+
+  // 89.9 -> "R$ 89,90"
+  formatarPreco(valor: number): string {
+    return valor.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+  }
+
+  finalizarCompra(): void {
+    if (this.carrinho.length === 0) {
+      return;
+    }
+
+    const dataAtual = new Date().toISOString();
+    const comprasParaFinalizar = this.carrinho.map((compra) => ({
+      ...compra,
+      data_compra: compra.data_compra || dataAtual,
+    }));
+
+    this.compraService.finalizarCompra(comprasParaFinalizar).subscribe({
+      next: () => {
+        this.carrinho = [];
+        this.jogosCarrinho.clear();
+        this.total = 0;
+        this.cdr.detectChanges();
+
+        this.modalCompra?.nativeElement.showModal();
+      },
+      error: (err) => {
+        console.error('Erro ao finalizar compra:', err);
+      },
+    });
+  }
 }

@@ -27,3 +27,14 @@
     <p>Não tem uma conta? <a routerLink="/usuario/cadastrar">Cadastre-se</a></p>
   </footer>
 </section>
+
+<dialog #modalLogin class="modal">
+  <div class="modal-icone" aria-hidden="true">✓</div>
+  <h2>Login realizado!</h2>
+  <p>Bem-vindo de volta! Clique abaixo para acessar a loja.</p>
+  <div class="modal-acoes">
+    <button type="button" class="btn-finalizar" (click)="irParaHome()">
+      Continuar
+    </button>
+  </div>
+</dialog>

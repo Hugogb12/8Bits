@@ -20,12 +20,12 @@ export class CompraService {
     return this.http.delete<Compra>(`${this.urlAPI}/${id_compra}`);
   }
 
-  finalizarCompra(compras: Compra[]): Observable<Compra[]> {
-    if (compras.length === 0) {
+  finalizarCompra(carrinho: Compra[]): Observable<Compra[]> {
+    if (carrinho.length === 0) {
       return of([]);
     }
 
-    const requisicoes = compras.map((compra) =>
+    const requisicoes = carrinho.map((compra) =>
       this.http.patch<Compra>(`${this.urlAPI}/${compra.id}`, {
         situacao: 'Comprado',
         data_compra: compra.data_compra,

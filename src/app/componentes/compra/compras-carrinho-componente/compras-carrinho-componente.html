@@ -3,24 +3,23 @@
 <div class="container">
   <h1 class="titulo">Carrinho</h1>
 
-  <!-- Depois: trocar o "4" pela quantidade total de itens vinda do .ts -->
-  <p class="contador">{{ jogosCarrinho.length }} itens</p>
+  <p class="contador">{{ jogosCarrinho.size }} {{ jogosCarrinho.size === 1 ? 'item' : 'itens' }}</p>
 
   <div class="layout">
     <section class="lista-itens" aria-label="Itens do carrinho">
-      @if(jogosCarrinho.length !== 0) {
-      @for(jogo of jogosCarrinho; track jogo.id) {
+      @if (jogosCarrinho.size > 0) {
+      @for (jogo of jogosCarrinho.entries(); track jogo[0]) {
       <article class="item">
         <div class="item-imagem">
-          <img [src]="jogo.img" [alt]="jogo.nome" />
+          <img [src]="jogo[1].img" [alt]="jogo[1].nome" />
         </div>
 
         <div class="item-info">
-          <h3>{{ jogo.nome }}</h3>
-          <strong class="preco">{{ jogo.preco | currency: 'BRL' }}</strong>
+          <h3>{{ jogo[1].nome }}</h3>
+          <strong class="preco">{{ formatarPreco(jogo[1].preco) }}</strong>
         </div>
 
-        <button type="button" class="btn-remover">
+        <button type="button" class="btn-remover" (click)="removerDoCarrinho(jogo[0])">
           <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
             <polyline points="3 6 5 6 21 6" />
             <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
@@ -36,24 +35,24 @@
     </section>
 
     <!-- ===== Resumo do pedido ===== -->
-    @if(jogosCarrinho.length !== 0) {
+    @if(jogosCarrinho.size !== 0) {
     <aside class="resumo">
       <h2>Resumo do pedido</h2>
       <dl class="valores">
         <div class="linha">
           <dt>Subtotal</dt>
-          <dd>{{ total | currency: 'BRL' }}</dd>
+          <dd>{{ formatarPreco(total) }}</dd>
         </div>
         <div class="linha">
           <dt>Desconto</dt>
-          <dd>R$0.00</dd>
+          <dd>{{ formatarPreco(0) }}</dd>
         </div>
         <div class="linha linha-total">
           <dt>Total</dt>
-          <dd>{{ total | currency: 'BRL' }}</dd>
+          <dd>{{ formatarPreco(total) }}</dd>
         </div>
       </dl>
-      <button type="button" class="btn-finalizar">Finalizar compra</button>
+      <button type="button" class="btn-finalizar" (click)="finalizarCompra()">Finalizar compra</button>
 
       <p class="seguro">
         <svg class="icone" viewBox="0 0 24 24" aria-hidden="true">
@@ -77,11 +76,11 @@
     }
   </div>
 
-  <dialog class="modal">
+  <dialog #modalCompra class="modal">
     <div class="modal-icone" aria-hidden="true">✓</div>
     <h2>Compra finalizada!</h2>
     <p>Seu pedido foi recebido. Você vai receber a confirmação por e-mail.</p>
-    <a routerLink="/" class="btn-finalizar">Voltar para a loja</a>
+    <a [routerLink]="['/home', id]" class="btn-finalizar">Voltar para a loja</a>
   </dialog>
 </div>
 

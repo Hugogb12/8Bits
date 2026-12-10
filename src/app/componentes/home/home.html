@@ -38,4 +38,27 @@
   </div>
 </section>
 
+<dialog #modalCarrinho class="modal">
+  <div class="modal-icone" aria-hidden="true">
+    @if (modalStatus === 'sucesso') {
+      ✓
+    } @else if (modalStatus === 'aviso') {
+      !
+    } @else {
+      ✕
+    }
+  </div>
+
+  <h2>{{ modalTitulo }}</h2>
+  <p>{{ modalMensagem }}</p>
+
+  <div class="modal-acoes">
+    <button type="button" class="btn-finalizar" (click)="fecharModal()">Fechar</button>
+
+    @if (modalStatus === 'sucesso') {
+      <a [routerLink]="['/carrinho', id]" class="btn-finalizar">Ver carrinho</a>
+    }
+  </div>
+</dialog>
+
 <app-footer [id]="id"></app-footer>

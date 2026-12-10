@@ -8,18 +8,18 @@
       "id": "3JPxNXul2-I"
     },
     {
-      "nome": "Hugo",
+      "nome": "Hugo Luiz",
       "email": "boladao@gmail.com",
       "senha": "123456",
-      "num_celular": null,
+      "num_celular": "44987111111",
       "id": "zw1r4XCxUoE"
     },
     {
-      "nome": "Air",
-      "email": "airrabelo@gmail.com",
+      "nome": "Davi Oliveira",
+      "email": "daviru@gmail.com",
       "senha": "123456",
       "num_celular": null,
-      "id": "M1q93jeRG4U"
+      "id": "FWPsh62mOxM"
     }
   ],
   "jogos": [
@@ -27,9 +27,15 @@
       "id": "__6OlwJCyRU",
       "nome": "Grand Theft Auto VI",
       "descricao": "Explore o estado de Leonida e as ruas vibrantes de Vice City na maior e mais imersiva evolução da série Grand Theft Auto.",
-      "generos": ["Ação", "Aventura", "Mundo Aberto"],
+      "generos": [
+        "Ação",
+        "Aventura",
+        "Mundo Aberto"
+      ],
       "classificacao": "+18",
-      "modo_de_jogo": ["Singleplayer"],
+      "modo_de_jogo": [
+        "Singleplayer"
+      ],
       "img": ".//public/img/GTA VI CAPA.webp",
       "img_gameplay": [
         ".//public/img/GTA VI gameplay 1.webp",
@@ -42,9 +48,16 @@
       "id": "TgKocYIEEvI",
       "nome": "Cult of The Lamb",
       "descricao": "Monte seu próprio culto em uma terra de falsos profetas, explore regiões misteriosas e conquiste seguidores fiéis para sobreviver.",
-      "generos": ["RPG", "Aventura", "Construção"],
+      "generos": [
+        "RPG",
+        "Aventura",
+        "Construção"
+      ],
       "classificacao": "+16",
-      "modo_de_jogo": ["Singleplayer", "Cooperative"],
+      "modo_de_jogo": [
+        "Singleplayer",
+        "Cooperative"
+      ],
       "img": ".//public/img/CULT OF THE LAMB CAPA.webp",
       "img_gameplay": [
         ".//public/img/CULT OF THE LAMB gameplay 1.webp",
@@ -57,9 +70,15 @@
       "id": "Jk9lMnOpQrS",
       "nome": "Hades II",
       "descricao": "Enfrente o Titã do Tempo neste roguelike de ação frenética inspirado na mitologia grega, com novas armas, bênçãos e desafios.",
-      "generos": ["Roguelike", "Ação", "Indie"],
+      "generos": [
+        "Roguelike",
+        "Ação",
+        "Indie"
+      ],
       "classificacao": "+14",
-      "modo_de_jogo": ["Singleplayer"],
+      "modo_de_jogo": [
+        "Singleplayer"
+      ],
       "img": ".//public/img/HADES II CAPA.webp",
       "img_gameplay": [
         ".//public/img/HADES II gameplay 1.webp",
@@ -72,9 +91,17 @@
       "id": "Ab3CdEfGhIj",
       "nome": "Baldur's Gate 3",
       "descricao": "Reúna seu grupo e retorne aos Reinos Esquecidos em um RPG épico de escolhas profundas, combate tático e narrativa ramificada.",
-      "generos": ["RPG", "Estratégia", "Fantasia"],
+      "generos": [
+        "RPG",
+        "Estratégia",
+        "Fantasia"
+      ],
       "classificacao": "+18",
-      "modo_de_jogo": ["Singleplayer", "Cooperative", "Multiplayer"],
+      "modo_de_jogo": [
+        "Singleplayer",
+        "Cooperative",
+        "Multiplayer"
+      ],
       "img": ".//public/img/BALDURS GATE 3 CAPA.webp",
       "img_gameplay": [
         ".//public/img/BALDURS GATE 3 gameplay 1.webp",
@@ -87,9 +114,17 @@
       "id": "Xy7ZtUvWxYz",
       "nome": "Stardew Valley",
       "descricao": "Herde a antiga fazenda do seu avô em Stardew Valley, cultive plantações, crie animais e construa uma nova vida na comunidade.",
-      "generos": ["Simulação", "RPG", "Construção"],
-      "classificacao": "Livre",
-      "modo_de_jogo": ["Singleplayer", "Cooperative", "Multiplayer"],
+      "generos": [
+        "Simulação",
+        "RPG",
+        "Construção"
+      ],
+      "classificacao": "L",
+      "modo_de_jogo": [
+        "Singleplayer",
+        "Cooperative",
+        "Multiplayer"
+      ],
       "img": ".//public/img/STARDEW VALLEY CAPA.webp",
       "img_gameplay": [
         ".//public/img/STARDEW VALLEY gameplay 1.webp",
@@ -102,9 +137,17 @@
       "id": "Mn4OpQrStUv",
       "nome": "Elden Ring",
       "descricao": "Ergam-se, Maculados: explore as Terras Intermédias em um RPG de ação em mundo aberto repleto de chefes colossais e segredos.",
-      "generos": ["RPG", "Ação", "Mundo Aberto"],
+      "generos": [
+        "RPG",
+        "Ação",
+        "Mundo Aberto"
+      ],
       "classificacao": "+16",
-      "modo_de_jogo": ["Singleplayer", "Cooperative", "Multiplayer"],
+      "modo_de_jogo": [
+        "Singleplayer",
+        "Cooperative",
+        "Multiplayer"
+      ],
       "img": ".//public/img/ELDEN RING CAPA.webp",
       "img_gameplay": [
         ".//public/img/ELDEN RING gameplay 1.webp",
@@ -117,9 +160,16 @@
       "id": "Gh5IjKlMnOp",
       "nome": "EA Sports FC 27",
       "descricao": "Entre em campo com clubes e seleções licenciadas, física aprimorada e modos competitivos para dominar o futebol mundial.",
-      "generos": ["Esportes", "Simulação"],
-      "classificacao": "Livre",
-      "modo_de_jogo": ["Singleplayer", "Cooperative", "Multiplayer"],
+      "generos": [
+        "Esportes",
+        "Simulação"
+      ],
+      "classificacao": "L",
+      "modo_de_jogo": [
+        "Singleplayer",
+        "Cooperative",
+        "Multiplayer"
+      ],
       "img": ".//public/img/EAFC 27 CAPA.webp",
       "img_gameplay": [
         ".//public/img/EAFC 27 gameplay 1.webp",
@@ -132,9 +182,16 @@
       "id": "Qr6StUvWxYz",
       "nome": "Portal 2",
       "descricao": "Use portais, física e raciocínio lógico para escapar dos laboratórios da Aperture Science em uma campanha solo ou cooperativa.",
-      "generos": ["Puzzle", "Plataforma", "Ficção Científica"],
+      "generos": [
+        "Puzzle",
+        "Plataforma",
+        "Ficção Científica"
+      ],
       "classificacao": "+10",
-      "modo_de_jogo": ["Singleplayer", "Cooperative"],
+      "modo_de_jogo": [
+        "Singleplayer",
+        "Cooperative"
+      ],
       "img": ".//public/img/PORTAL 2 CAPA.webp",
       "img_gameplay": [
         ".//public/img/PORTAL 2 gameplay 1.webp",
@@ -147,9 +204,15 @@
       "id": "Ab7CdEfGhIj",
       "nome": "Resident Evil 4 Remake",
       "descricao": "Reviva o clássico do survival horror com gráficos modernos, jogabilidade reimaginada e tensão constante em uma vila isolada.",
-      "generos": ["Survival Horror", "Ação", "Tiro"],
+      "generos": [
+        "Survival Horror",
+        "Ação",
+        "Tiro"
+      ],
       "classificacao": "+18",
-      "modo_de_jogo": ["Singleplayer"],
+      "modo_de_jogo": [
+        "Singleplayer"
+      ],
       "img": ".//public/img/RESIDENT EVIL 4 REMAKE CAPA.webp",
       "img_gameplay": [
         ".//public/img/RESIDENT EVIL 4 REMAKE gameplay 1.webp",
@@ -162,9 +225,17 @@
       "id": "Ij8KlMnOpQr",
       "nome": "Minecraft",
       "descricao": "Construa, explore e sobreviva em mundos infinitos gerados proceduralmente, sozinho ou com amigos em diferentes modos de jogo.",
-      "generos": ["Sobrevivência", "Construção", "Mundo Aberto"],
-      "classificacao": "Livre",
-      "modo_de_jogo": ["Singleplayer", "Cooperative", "Multiplayer"],
+      "generos": [
+        "Sobrevivência",
+        "Construção",
+        "Mundo Aberto"
+      ],
+      "classificacao": "L",
+      "modo_de_jogo": [
+        "Singleplayer",
+        "Cooperative",
+        "Multiplayer"
+      ],
       "img": ".//public/img/MINECRAFT CAPA.webp",
       "img_gameplay": [
         ".//public/img/MINECRAFT gameplay 1.webp",
@@ -177,9 +248,15 @@
       "id": "St9UvWxYzAb",
       "nome": "Hollow Knight",
       "descricao": "Desça às profundezas do reino esquecido de Hallownest neste metroidvania desenhado à mão com combate preciso e atmosfera sombria.",
-      "generos": ["Metroidvania", "Ação", "Indie"],
+      "generos": [
+        "Metroidvania",
+        "Ação",
+        "Indie"
+      ],
       "classificacao": "+10",
-      "modo_de_jogo": ["Singleplayer"],
+      "modo_de_jogo": [
+        "Singleplayer"
+      ],
       "img": ".//public/img/HOLLOW KNIGHT CAPA.webp",
       "img_gameplay": [
         ".//public/img/HOLLOW KNIGHT gameplay 1.webp",
@@ -192,9 +269,15 @@
       "id": "Cd0EfGhIjKl",
       "nome": "Cities: Skylines II",
       "descricao": "Planeje, construa e gerencie uma metrópole realista desde o zero, lidando com economia, transporte e infraestrutura urbana.",
-      "generos": ["Simulação", "Estratégia", "Construção"],
-      "classificacao": "Livre",
-      "modo_de_jogo": ["Singleplayer"],
+      "generos": [
+        "Simulação",
+        "Estratégia",
+        "Construção"
+      ],
+      "classificacao": "L",
+      "modo_de_jogo": [
+        "Singleplayer"
+      ],
       "img": ".//public/img/CITIES SKYLINES II CAPA.webp",
       "img_gameplay": [
         ".//public/img/CITIES SKYLINES II gameplay 1.webp",
@@ -207,9 +290,15 @@
       "id": "Op1QrStUvWx",
       "nome": "It Takes Two",
       "descricao": "Embarque em uma jornada cooperativa criativa e emocionante onde dois jogadores precisam trabalhar juntos para superar cada desafio.",
-      "generos": ["Aventura", "Plataforma", "Puzzle"],
+      "generos": [
+        "Aventura",
+        "Plataforma",
+        "Puzzle"
+      ],
       "classificacao": "+12",
-      "modo_de_jogo": ["Cooperative"],
+      "modo_de_jogo": [
+        "Cooperative"
+      ],
       "img": ".//public/img/IT TAKES TWO CAPA.webp",
       "img_gameplay": [
         ".//public/img/IT TAKES TWO gameplay 1.webp",
@@ -222,9 +311,15 @@
       "id": "Wx2YzAbCdEf",
       "nome": "Slime Rancher 2",
       "descricao": "Continue as aventuras de Beatrix LeBeau na Ilha Arco-Íris, descobrindo novos slimes, recursos e mistérios para expandir seu rancho.",
-      "generos": ["Casual", "Mundo Aberto", "Indie"],
-      "classificacao": "Livre",
-      "modo_de_jogo": ["Singleplayer"],
+      "generos": [
+        "Casual",
+        "Mundo Aberto",
+        "Indie"
+      ],
+      "classificacao": "L",
+      "modo_de_jogo": [
+        "Singleplayer"
+      ],
       "img": ".//public/img/SLIME RANCHER 2 CAPA.webp",
       "img_gameplay": [
         ".//public/img/SLIME RANCHER 2 gameplay 1.webp",
@@ -237,9 +332,16 @@
       "id": "Kl3MnOpQrSt",
       "nome": "Cyberpunk 2077",
       "descricao": "Assuma o papel de V em Night City, uma megalópole obcecada por poder e modificações corporais, neste RPG de ação em mundo aberto.",
-      "generos": ["RPG", "Ação", "Mundo Aberto", "Ficção Científica"],
+      "generos": [
+        "RPG",
+        "Ação",
+        "Mundo Aberto",
+        "Ficção Científica"
+      ],
       "classificacao": "+18",
-      "modo_de_jogo": ["Singleplayer"],
+      "modo_de_jogo": [
+        "Singleplayer"
+      ],
       "img": ".//public/img/CYBERPUNK CAPA.webp",
       "img_gameplay": [
         ".//public/img/CYBERPUNK gameplay 1.webp",
@@ -251,36 +353,92 @@
   ],
   "compras": [
     {
-      "id": "oQ-WQ5IPKgI",
       "id_usuario": "3JPxNXul2-I",
       "id_jogo": "__6OlwJCyRU",
-      "data_compra": "19/11/2026",
+      "data_compra": "2026-12-10T17:07:59.970Z",
       "situacao": "Comprado",
-      "preco_pago": 490
+      "preco_pago": 490,
+      "id": "oQ-WQ5IPKgI"
     },
     {
-      "id": "oAtjfzwudsI",
-      "id_usuario": "3JPxNXul2-I",
-      "id_jogo": "TgKocYIEEvI",
-      "data_compra": null,
-      "situacao": "Carrinho",
-      "preco_pago": 67
-    },
-    {
-      "id": "b9KlmNopQrS",
       "id_usuario": "zw1r4XCxUoE",
       "id_jogo": "TgKocYIEEvI",
-      "data_compra": null,
-      "situacao": "Carrinho",
-      "preco_pago": 67
+      "data_compra": "2026-12-10T17:11:07.621Z",
+      "situacao": "Comprado",
+      "preco_pago": 67,
+      "id": "b9KlmNopQrS"
     },
     {
-      "id": "ajRR3oOO0_0",
       "id_usuario": "3JPxNXul2-I",
+      "id_jogo": "Ab7CdEfGhIj",
+      "data_compra": "2026-12-10T17:07:59.970Z",
+      "situacao": "Comprado",
+      "preco_pago": 249.5,
+      "id": "jX7Tm9UUaiM"
+    },
+    {
+      "id_usuario": "zw1r4XCxUoE",
+      "id_jogo": "Mn4OpQrStUv",
+      "data_compra": "2026-12-10T17:12:16.302Z",
+      "situacao": "Comprado",
+      "preco_pago": 229.9,
+      "id": "FuzdXOYYyl8"
+    },
+    {
+      "id_usuario": "zw1r4XCxUoE",
       "id_jogo": "Wx2YzAbCdEf",
+      "data_compra": "2026-12-10T17:12:53.861Z",
+      "situacao": "Comprado",
+      "preco_pago": 90,
+      "id": "hP13BSkEggI"
+    },
+    {
+      "id_usuario": "zw1r4XCxUoE",
+      "id_jogo": "__6OlwJCyRU",
+      "data_compra": "2026-12-10T17:12:53.861Z",
+      "situacao": "Comprado",
+      "preco_pago": 600,
+      "id": "xHJpko9MCBI"
+    },
+    {
+      "id_usuario": "3JPxNXul2-I",
+      "id_jogo": "TgKocYIEEvI",
       "data_compra": null,
       "situacao": "Carrinho",
-      "preco_pago": 90
+      "preco_pago": 67,
+      "id": "3VGev0R4fTY"
+    },
+    {
+      "id_usuario": "FWPsh62mOxM",
+      "id_jogo": "Ab7CdEfGhIj",
+      "data_compra": "2026-12-10T19:00:34.825Z",
+      "situacao": "Comprado",
+      "preco_pago": 249.5,
+      "id": "JDFhM2diAe4"
+    },
+    {
+      "id_usuario": "FWPsh62mOxM",
+      "id_jogo": "Mn4OpQrStUv",
+      "data_compra": "2026-12-10T19:00:34.825Z",
+      "situacao": "Comprado",
+      "preco_pago": 229.9,
+      "id": "mmpQ9yBrMnk"
+    },
+    {
+      "id_usuario": "FWPsh62mOxM",
+      "id_jogo": "TgKocYIEEvI",
+      "data_compra": "2026-12-10T19:00:34.825Z",
+      "situacao": "Comprado",
+      "preco_pago": 67,
+      "id": "027p3xtWbdc"
+    },
+    {
+      "id_usuario": "FWPsh62mOxM",
+      "id_jogo": "Ij8KlMnOpQr",
+      "data_compra": null,
+      "situacao": "Carrinho",
+      "preco_pago": 129,
+      "id": "9rli92GaaWI"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

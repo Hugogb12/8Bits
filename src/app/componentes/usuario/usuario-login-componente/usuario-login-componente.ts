@@ -1,5 +1,5 @@
 
-import { Component, inject } from '@angular/core';
+import { ChangeDetectorRef, Component, ElementRef, inject, ViewChild } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { UsuarioService } from '../../../servicos/usuario/usuario-service';
@@ -19,8 +19,11 @@ export class UsuarioLoginComponente {
 
   private rota = inject(Router);
   private usuarioService = inject(UsuarioService);
+  private cdr = inject(ChangeDetectorRef);
+  @ViewChild('modalLogin') modalLogin?: ElementRef<HTMLDialogElement>;
 
   mensagemErro = '';
+  private idUsuarioLogado: string | null = null;
 
   login() {
 
@@ -36,9 +39,10 @@ export class UsuarioLoginComponente {
           usuario => usuario.senha === this.senha
         );
 
-        if (usuarioEncontrado) {
-          alert('Login realizado com sucesso!');
-          this.rota.navigate(['/home', usuarioEncontrado.id]);
+        if (usuarioEncontrado && usuarioEncontrado.id) {
+          this.idUsuarioLogado = usuarioEncontrado.id;
+          this.cdr.detectChanges();
+          this.modalLogin?.nativeElement.showModal();
         } else {
           this.mensagemErro = 'E-mail ou senha incorretos!';
         }
@@ -50,5 +54,13 @@ export class UsuarioLoginComponente {
       }
     });
 
+  }
+
+  irParaHome(): void {
+    this.modalLogin?.nativeElement.close();
+
+    if (this.idUsuarioLogado !== null) {
+      this.rota.navigate(['/home', this.idUsuarioLogado]);
+    }
   }
 }

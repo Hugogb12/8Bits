@@ -69,3 +69,14 @@
     <p>Já possui uma conta? <a routerLink="/usuario/login">Faça Login</a></p>
   </footer>
 </section>
+
+<dialog #modalCadastro class="modal">
+  <div class="modal-icone" aria-hidden="true">✓</div>
+  <h2>Cadastro concluído!</h2>
+  <p>Usuário cadastrado com sucesso!</p>
+  <div class="modal-acoes">
+    <button type="button" class="btn-finalizar" (click)="irParaLogin()">
+      Ir para o login
+    </button>
+  </div>
+</dialog>

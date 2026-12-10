@@ -27,7 +27,7 @@
 
   </div>
 
-  <p class="contador">{{ jogosFiltrados.length }} jogos</p>
+  <p class="contador">{{ jogosFiltrados.length }} {{ jogosFiltrados.length === 1 ? 'jogo' : 'jogos' }}</p>
 
   <div class="grade-jogos">
     @for (jogo of jogosFiltrados; track jogo.id) {
@@ -38,7 +38,7 @@
         </div>
         <div class="card-info">
           <h3>{{ jogo.nome }}</h3>
-          <strong class="preco">R$ {{ jogo.preco }}</strong>
+          <strong class="preco">{{ formatarPreco(jogo.preco) }}</strong>
         </div>
       </a>
       <button type="button" class="btn-card" (click)="adicionarAoCarrinho(jogo)">
@@ -55,5 +55,28 @@
   </div>
   }
 </div>
+
+<dialog #modalCarrinho class="modal">
+  <div class="modal-icone" aria-hidden="true">
+    @if (modalStatus === 'sucesso') {
+      ✓
+    } @else if (modalStatus === 'aviso') {
+      !
+    } @else {
+      ✕
+    }
+  </div>
+
+  <h2>{{ modalTitulo }}</h2>
+  <p>{{ modalMensagem }}</p>
+
+  <div class="modal-acoes">
+    <button type="button" class="btn-finalizar" (click)="fecharModal()">Fechar</button>
+
+    @if (modalStatus === 'sucesso') {
+      <a [routerLink]="['/carrinho', id]" class="btn-finalizar">Ver carrinho</a>
+    }
+  </div>
+</dialog>
 
 <app-footer [id]="id"></app-footer>

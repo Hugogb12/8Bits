@@ -4,5 +4,5 @@ export interface Compra {
   id_jogo: string,
   data_compra: string | null,
   situacao: "Carrinho" | "Comprado",
-  preco_pago: number
+  preco_pago: number | null
 }

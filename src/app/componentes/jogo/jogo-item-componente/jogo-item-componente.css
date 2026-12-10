@@ -215,7 +215,6 @@
    
    
    
-   
   /* Card de compra */
   .card-compra {
     padding: 22px;
@@ -496,11 +495,11 @@
    
   /* cor do selo conforme a idade que vem do json */
   .selo-idade[data-idade='L'] { background: #1fa64a; }
-  .selo-idade[data-idade='10'] { background: #1c7ed6; }
-  .selo-idade[data-idade='12'] { background: #f2b705; }
-  .selo-idade[data-idade='14'] { background: #f76707; }
-  .selo-idade[data-idade='16'] { background: #e03131; }
-  .selo-idade[data-idade='18'] { background: #111111; }
+  .selo-idade[data-idade='+10'] { background: #1c7ed6; }
+  .selo-idade[data-idade='+12'] { background: #f2b705; }
+  .selo-idade[data-idade='+14'] { background: #f76707; }
+  .selo-idade[data-idade='+16'] { background: #e03131; }
+  .selo-idade[data-idade='+18'] { background: #111111; }
    
   .antes-comprar h4 {
     margin: 16px 0 8px;
@@ -514,6 +513,94 @@
     line-height: 1.7;
     color: var(--texto-suave);
   }
+
+/* ===== Modal (dialog) ===== */
+.modal {
+  margin: auto;
+  width: min(420px, calc(100% - 32px));
+  padding: 36px 32px 32px;
+  background: #fff;
+  border: 2px solid #241542;
+  box-shadow: 6px 6px 0 #241542;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #1c1530;
+  text-align: center;
+}
+
+.modal::backdrop {
+  background: rgba(36, 21, 66, 0.55);
+}
+
+.modal-icone {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  background: #d9f99d; /* padrão sucesso */
+  border: 2px solid #241542;
+  font-size: 30px;
+  font-weight: 700;
+  color: #241542;
+}
+
+/* Variações opcionais para aviso e erro */
+.modal-icone--aviso {
+  background: #fef08a;
+}
+
+.modal-icone--erro {
+  background: #fecaca;
+}
+
+.modal h2 {
+  margin: 0 0 12px;
+  font-family: 'Silkscreen', monospace;
+  font-size: 24px;
+  font-weight: 400;
+  color: #241542;
+}
+
+.modal p {
+  margin: 0 0 28px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4b4363;
+}
+
+.modal-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.modal-acoes .btn-finalizar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  background: #241542;
+  border: 2px solid #241542;
+  box-shadow: 3px 3px 0 #4b4363;
+  font-family: 'Silkscreen', monospace;
+  font-size: 13px;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.modal-acoes .btn-finalizar:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #4b4363;
+}
+
+.modal-acoes .btn-finalizar:first-child {
+  background: #fff;
+  color: #241542;
+  box-shadow: 3px 3px 0 #241542;
+}
+
    
   /* ================= CELULAR / TABLET ================= */
   @media (max-width: 900px) {
