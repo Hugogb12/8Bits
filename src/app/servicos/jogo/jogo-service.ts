@@ -21,6 +21,6 @@ export class JogoService {
   }
 
   buscarJogoPorId(id_jogo: string): Observable<Jogo> {
-    return this.http.get<Jogo>(`${this.urlAPI}?id=${id_jogo}`);
+    return this.http.get<Jogo>(`${this.urlAPI}/${id_jogo}`);
   }
 }
