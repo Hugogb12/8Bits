@@ -26,15 +26,10 @@
     {
       "id": "__6OlwJCyRU",
       "nome": "Grand Theft Auto VI",
-      "generos": [
-        "Ação",
-        "Aventura",
-        "Mundo Aberto"
-      ],
-      "classificação": "+18",
-      "modo_de_jogo": [
-        "Singleplayer"
-      ],
+      "descricao": "Explore o estado de Leonida e as ruas vibrantes de Vice City na maior e mais imersiva evolução da série Grand Theft Auto.",
+      "generos": ["Ação", "Aventura", "Mundo Aberto"],
+      "classificacao": "+18",
+      "modo_de_jogo": ["Singleplayer"],
       "img": ".//public/img/GTA VI CAPA.webp",
       "img_gameplay": [
         ".//public/img/GTA VI gameplay 1.webp",
@@ -46,16 +41,10 @@
     {
       "id": "TgKocYIEEvI",
       "nome": "Cult of The Lamb",
-      "generos": [
-        "RPG",
-        "Aventura",
-        "Construção"
-      ],
-      "classificação": "+16",
-      "modo_de_jogo": [
-        "Singleplayer",
-        "Cooperative"
-      ],
+      "descricao": "Monte seu próprio culto em uma terra de falsos profetas, explore regiões misteriosas e conquiste seguidores fiéis para sobreviver.",
+      "generos": ["RPG", "Aventura", "Construção"],
+      "classificacao": "+16",
+      "modo_de_jogo": ["Singleplayer", "Cooperative"],
       "img": ".//public/img/CULT OF THE LAMB CAPA.webp",
       "img_gameplay": [
         ".//public/img/CULT OF THE LAMB gameplay 1.webp",
@@ -67,15 +56,10 @@
     {
       "id": "Jk9lMnOpQrS",
       "nome": "Hades II",
-      "generos": [
-        "Roguelike",
-        "Ação",
-        "Indie"
-      ],
-      "classificação": "+14",
-      "modo_de_jogo": [
-        "Singleplayer"
-      ],
+      "descricao": "Enfrente o Titã do Tempo neste roguelike de ação frenética inspirado na mitologia grega, com novas armas, bênçãos e desafios.",
+      "generos": ["Roguelike", "Ação", "Indie"],
+      "classificacao": "+14",
+      "modo_de_jogo": ["Singleplayer"],
       "img": ".//public/img/HADES II CAPA.webp",
       "img_gameplay": [
         ".//public/img/HADES II gameplay 1.webp",
@@ -87,17 +71,10 @@
     {
       "id": "Ab3CdEfGhIj",
       "nome": "Baldur's Gate 3",
-      "generos": [
-        "RPG",
-        "Estratégia",
-        "Fantasia"
-      ],
-      "classificação": "+18",
-      "modo_de_jogo": [
-        "Singleplayer",
-        "Cooperative",
-        "Multiplayer"
-      ],
+      "descricao": "Reúna seu grupo e retorne aos Reinos Esquecidos em um RPG épico de escolhas profundas, combate tático e narrativa ramificada.",
+      "generos": ["RPG", "Estratégia", "Fantasia"],
+      "classificacao": "+18",
+      "modo_de_jogo": ["Singleplayer", "Cooperative", "Multiplayer"],
       "img": ".//public/img/BALDURS GATE 3 CAPA.webp",
       "img_gameplay": [
         ".//public/img/BALDURS GATE 3 gameplay 1.webp",
@@ -109,17 +86,10 @@
     {
       "id": "Xy7ZtUvWxYz",
       "nome": "Stardew Valley",
-      "generos": [
-        "Simulação",
-        "RPG",
-        "Construção"
-      ],
-      "classificação": "Livre",
-      "modo_de_jogo": [
-        "Singleplayer",
-        "Cooperative",
-        "Multiplayer"
-      ],
+      "descricao": "Herde a antiga fazenda do seu avô em Stardew Valley, cultive plantações, crie animais e construa uma nova vida na comunidade.",
+      "generos": ["Simulação", "RPG", "Construção"],
+      "classificacao": "Livre",
+      "modo_de_jogo": ["Singleplayer", "Cooperative", "Multiplayer"],
       "img": ".//public/img/STARDEW VALLEY CAPA.webp",
       "img_gameplay": [
         ".//public/img/STARDEW VALLEY gameplay 1.webp",
@@ -131,17 +101,10 @@
     {
       "id": "Mn4OpQrStUv",
       "nome": "Elden Ring",
-      "generos": [
-        "RPG",
-        "Ação",
-        "Mundo Aberto"
-      ],
-      "classificação": "+16",
-      "modo_de_jogo": [
-        "Singleplayer",
-        "Cooperative",
-        "Multiplayer"
-      ],
+      "descricao": "Ergam-se, Maculados: explore as Terras Intermédias em um RPG de ação em mundo aberto repleto de chefes colossais e segredos.",
+      "generos": ["RPG", "Ação", "Mundo Aberto"],
+      "classificacao": "+16",
+      "modo_de_jogo": ["Singleplayer", "Cooperative", "Multiplayer"],
       "img": ".//public/img/ELDEN RING CAPA.webp",
       "img_gameplay": [
         ".//public/img/ELDEN RING gameplay 1.webp",
@@ -153,16 +116,10 @@
     {
       "id": "Gh5IjKlMnOp",
       "nome": "EA Sports FC 27",
-      "generos": [
-        "Esportes",
-        "Simulação"
-      ],
-      "classificação": "Livre",
-      "modo_de_jogo": [
-        "Singleplayer",
-        "Cooperative",
-        "Multiplayer"
-      ],
+      "descricao": "Entre em campo com clubes e seleções licenciadas, física aprimorada e modos competitivos para dominar o futebol mundial.",
+      "generos": ["Esportes", "Simulação"],
+      "classificacao": "Livre",
+      "modo_de_jogo": ["Singleplayer", "Cooperative", "Multiplayer"],
       "img": ".//public/img/EAFC 27 CAPA.webp",
       "img_gameplay": [
         ".//public/img/EAFC 27 gameplay 1.webp",
@@ -174,16 +131,10 @@
     {
       "id": "Qr6StUvWxYz",
       "nome": "Portal 2",
-      "generos": [
-        "Puzzle",
-        "Plataforma",
-        "Ficção Científica"
-      ],
-      "classificação": "+10",
-      "modo_de_jogo": [
-        "Singleplayer",
-        "Cooperative"
-      ],
+      "descricao": "Use portais, física e raciocínio lógico para escapar dos laboratórios da Aperture Science em uma campanha solo ou cooperativa.",
+      "generos": ["Puzzle", "Plataforma", "Ficção Científica"],
+      "classificacao": "+10",
+      "modo_de_jogo": ["Singleplayer", "Cooperative"],
       "img": ".//public/img/PORTAL 2 CAPA.webp",
       "img_gameplay": [
         ".//public/img/PORTAL 2 gameplay 1.webp",
@@ -195,15 +146,10 @@
     {
       "id": "Ab7CdEfGhIj",
       "nome": "Resident Evil 4 Remake",
-      "generos": [
-        "Survival Horror",
-        "Ação",
-        "Tiro"
-      ],
-      "classificação": "+18",
-      "modo_de_jogo": [
-        "Singleplayer"
-      ],
+      "descricao": "Reviva o clássico do survival horror com gráficos modernos, jogabilidade reimaginada e tensão constante em uma vila isolada.",
+      "generos": ["Survival Horror", "Ação", "Tiro"],
+      "classificacao": "+18",
+      "modo_de_jogo": ["Singleplayer"],
       "img": ".//public/img/RESIDENT EVIL 4 REMAKE CAPA.webp",
       "img_gameplay": [
         ".//public/img/RESIDENT EVIL 4 REMAKE gameplay 1.webp",
@@ -215,17 +161,10 @@
     {
       "id": "Ij8KlMnOpQr",
       "nome": "Minecraft",
-      "generos": [
-        "Sobrevivência",
-        "Construção",
-        "Mundo Aberto"
-      ],
-      "classificação": "Livre",
-      "modo_de_jogo": [
-        "Singleplayer",
-        "Cooperative",
-        "Multiplayer"
-      ],
+      "descricao": "Construa, explore e sobreviva em mundos infinitos gerados proceduralmente, sozinho ou com amigos em diferentes modos de jogo.",
+      "generos": ["Sobrevivência", "Construção", "Mundo Aberto"],
+      "classificacao": "Livre",
+      "modo_de_jogo": ["Singleplayer", "Cooperative", "Multiplayer"],
       "img": ".//public/img/MINECRAFT CAPA.webp",
       "img_gameplay": [
         ".//public/img/MINECRAFT gameplay 1.webp",
@@ -237,15 +176,10 @@
     {
       "id": "St9UvWxYzAb",
       "nome": "Hollow Knight",
-      "generos": [
-        "Metroidvania",
-        "Ação",
-        "Indie"
-      ],
-      "classificação": "+10",
-      "modo_de_jogo": [
-        "Singleplayer"
-      ],
+      "descricao": "Desça às profundezas do reino esquecido de Hallownest neste metroidvania desenhado à mão com combate preciso e atmosfera sombria.",
+      "generos": ["Metroidvania", "Ação", "Indie"],
+      "classificacao": "+10",
+      "modo_de_jogo": ["Singleplayer"],
       "img": ".//public/img/HOLLOW KNIGHT CAPA.webp",
       "img_gameplay": [
         ".//public/img/HOLLOW KNIGHT gameplay 1.webp",
@@ -257,15 +191,10 @@
     {
       "id": "Cd0EfGhIjKl",
       "nome": "Cities: Skylines II",
-      "generos": [
-        "Simulação",
-        "Estratégia",
-        "Construção"
-      ],
-      "classificação": "Livre",
-      "modo_de_jogo": [
-        "Singleplayer"
-      ],
+      "descricao": "Planeje, construa e gerencie uma metrópole realista desde o zero, lidando com economia, transporte e infraestrutura urbana.",
+      "generos": ["Simulação", "Estratégia", "Construção"],
+      "classificacao": "Livre",
+      "modo_de_jogo": ["Singleplayer"],
       "img": ".//public/img/CITIES SKYLINES II CAPA.webp",
       "img_gameplay": [
         ".//public/img/CITIES SKYLINES II gameplay 1.webp",
@@ -277,15 +206,10 @@
     {
       "id": "Op1QrStUvWx",
       "nome": "It Takes Two",
-      "generos": [
-        "Aventura",
-        "Plataforma",
-        "Puzzle"
-      ],
-      "classificação": "+12",
-      "modo_de_jogo": [
-        "Cooperative"
-      ],
+      "descricao": "Embarque em uma jornada cooperativa criativa e emocionante onde dois jogadores precisam trabalhar juntos para superar cada desafio.",
+      "generos": ["Aventura", "Plataforma", "Puzzle"],
+      "classificacao": "+12",
+      "modo_de_jogo": ["Cooperative"],
       "img": ".//public/img/IT TAKES TWO CAPA.webp",
       "img_gameplay": [
         ".//public/img/IT TAKES TWO gameplay 1.webp",
@@ -297,15 +221,10 @@
     {
       "id": "Wx2YzAbCdEf",
       "nome": "Slime Rancher 2",
-      "generos": [
-        "Casual",
-        "Mundo Aberto",
-        "Indie"
-      ],
-      "classificação": "Livre",
-      "modo_de_jogo": [
-        "Singleplayer"
-      ],
+      "descricao": "Continue as aventuras de Beatrix LeBeau na Ilha Arco-Íris, descobrindo novos slimes, recursos e mistérios para expandir seu rancho.",
+      "generos": ["Casual", "Mundo Aberto", "Indie"],
+      "classificacao": "Livre",
+      "modo_de_jogo": ["Singleplayer"],
       "img": ".//public/img/SLIME RANCHER 2 CAPA.webp",
       "img_gameplay": [
         ".//public/img/SLIME RANCHER 2 gameplay 1.webp",
@@ -317,16 +236,10 @@
     {
       "id": "Kl3MnOpQrSt",
       "nome": "Cyberpunk 2077",
-      "generos": [
-        "RPG",
-        "Ação",
-        "Mundo Aberto",
-        "Ficção Científica"
-      ],
-      "classificação": "+18",
-      "modo_de_jogo": [
-        "Singleplayer"
-      ],
+      "descricao": "Assuma o papel de V em Night City, uma megalópole obcecada por poder e modificações corporais, neste RPG de ação em mundo aberto.",
+      "generos": ["RPG", "Ação", "Mundo Aberto", "Ficção Científica"],
+      "classificacao": "+18",
+      "modo_de_jogo": ["Singleplayer"],
       "img": ".//public/img/CYBERPUNK CAPA.webp",
       "img_gameplay": [
         ".//public/img/CYBERPUNK gameplay 1.webp",
@@ -354,7 +267,7 @@
       "preco_pago": 67
     },
     {
-      "id": "oAtjfzwudsI",
+      "id": "b9KlmNopQrS",
       "id_usuario": "zw1r4XCxUoE",
       "id_jogo": "TgKocYIEEvI",
       "data_compra": null,

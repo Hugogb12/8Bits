@@ -41,7 +41,9 @@
           <strong class="preco">R$ {{ jogo.preco }}</strong>
         </div>
       </a>
-      <button type="button" class="btn-card">Adicionar ao carrinho</button>
+      <button type="button" class="btn-card" (click)="adicionarAoCarrinho(jogo)">
+        Adicionar ao carrinho
+      </button>
     </article>
     }
   </div>

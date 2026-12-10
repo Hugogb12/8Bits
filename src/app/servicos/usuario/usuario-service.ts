@@ -16,11 +16,15 @@ export class UsuarioService {
     return this.http.get<Usuario[]>(`${this.urlAPI}?email=${email}`);
   }
 
+  buscarUsuarioPorId(id_usuario: string): Observable<Usuario> {
+    return this.http.get<Usuario>(`${this.urlAPI}/${id_usuario}`);
+  }
+
   editarUsuario(usuario: Usuario): Observable<Usuario> {
-    return this.http.put<Usuario>(this.urlAPI, usuario);
+    return this.http.put<Usuario>(`${this.urlAPI}/${usuario.id}`, usuario);
   }
 
   excluirUsuario(id_usuario: string): Observable<Usuario> {
-    return this.http.delete<Usuario>(`${this.urlAPI}?id=${id_usuario}`);
+    return this.http.delete<Usuario>(`${this.urlAPI}/${id_usuario}`);
   }
 }

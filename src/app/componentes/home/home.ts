@@ -1,7 +1,9 @@
 import { ChangeDetectorRef, Component, inject, OnInit } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { JogoService } from '../../servicos/jogo/jogo-service';
+import { CompraService } from '../../servicos/compra/compra-service';
 import { Jogo } from '../../interfaces/Jogo';
+import { Compra } from '../../interfaces/Compra';
 import { HeaderComponente } from '../header/header';
 import { FooterComponente } from '../footer/footer';
 
@@ -15,6 +17,7 @@ export class HomeComponente implements OnInit {
   private route = inject(ActivatedRoute);
   id = this.route.snapshot.paramMap.get('id');
   private jogoService = inject(JogoService);
+  private compraService = inject(CompraService);
   private cdr = inject(ChangeDetectorRef);
   jogos: Jogo[] = [];
   jogosDestaque: Jogo[] = [];
@@ -50,8 +53,47 @@ export class HomeComponente implements OnInit {
     return valor.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
   }
 
-  adicionarAoCarrinho(produto: Jogo) {
-    // depois você liga isso a um serviço de carrinho
-    console.log('Adicionado ao carrinho:', produto.nome);
+  adicionarAoCarrinho(jogo: Jogo): void {
+    if (!this.id) {
+      alert('Faça login para adicionar jogos ao carrinho.');
+      return;
+    }
+
+    if (!jogo.id) {
+      return;
+    }
+
+    this.compraService.buscarItensCarrinho(this.id).subscribe({
+      next: (itens) => {
+        const jaNoCarrinho = itens.some((item) => String(item.id_jogo) === String(jogo.id));
+
+        if (jaNoCarrinho) {
+          alert(`${jogo.nome} já está no seu carrinho!`);
+          return;
+        }
+
+        const novaCompra: Compra = {
+          id_usuario: this.id!,
+          id_jogo: jogo.id!,
+          data_compra: null,
+          situacao: 'Carrinho',
+          preco_pago: Number(jogo.preco),
+        };
+
+        this.compraService.adicionarAoCarrinho(novaCompra).subscribe({
+          next: () => {
+            alert(`${jogo.nome} adicionado ao carrinho!`);
+          },
+          error: (err) => {
+            console.error('Erro ao adicionar ao carrinho:', err);
+            alert('Não foi possível adicionar o jogo ao carrinho.');
+          },
+        });
+      },
+      error: (err) => {
+        console.error('Erro ao verificar carrinho:', err);
+        alert('Erro ao conectar com o servidor.');
+      },
+    });
   }
 }
